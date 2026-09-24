@@ -1,0 +1,190 @@
+# word|pos|clue|example  (B2)
+absurd|adj|Completely silly and unreasonable.|It's absurd to pay 10 euros for a coffee.
+accommodation|n|A place to live or stay, like a hotel room or a flat.|The price includes flights and accommodation.
+acknowledge|v|To accept or admit that something is true or exists.|He acknowledged that he had made a mistake.
+adequate|adj|Good enough or large enough for a purpose, but not excellent.|The pay is adequate, but not great.
+adore|v|To love someone or something very much.|She adores her grandchildren.
+affordable|adj|Cheap enough for most people to buy.|It's hard to find affordable housing in the city.
+alter|v|To change something, usually a little.|We had to alter our plans because of the weather.
+ambiguous|adj|Having more than one possible meaning, so it is not clear.|His answer was deliberately ambiguous.
+anticipate|v|To expect something and prepare for it before it happens.|We don't anticipate any problems.
+arrogant|adj|Behaving as if you are better or more important than other people.|He's so arrogant that nobody likes him.
+assess|v|To judge the quality, value or importance of something.|The teacher will assess your work at the end of the month.
+astonished|adj|Extremely surprised.|I was astonished by how much she had changed.
+bankrupt|adj|Unable to pay your debts, so your business has to close.|The company went bankrupt last year.
+barrier|n|Something that stops people from going somewhere or doing something.|Language can be a barrier to finding work.
+betray|v|To hurt someone who trusts you, for example by telling their secrets.|He betrayed his best friend for money.
+bizarre|adj|Very strange and unusual.|It was a bizarre situation.
+blend|v|To mix two or more things together completely.|Blend the fruit with some yogurt.
+boost|v|To help something to increase or improve.|The good news boosted her confidence.
+breathtaking|adj|So beautiful or surprising that it makes you stop breathing for a moment.|The view from the summit was breathtaking.
+browse|v|To look at things in a shop or online without a clear plan to buy.|I like to browse in bookshops.
+bruise|n|A dark mark on the skin after you are hit or fall.|I have a huge bruise on my leg.
+budget|n|The amount of money you have to spend, and your plan for spending it.|We're on a tight budget this month.
+bully|v|To hurt or frighten someone smaller or weaker, again and again.|He was bullied at school.
+cheat|v|To act dishonestly to win or get an advantage, for example in an exam.|He cheated in the maths test.
+chew|v|To break food into small pieces with your teeth.|Chew your food slowly.
+clumsy|adj|Moving in a careless way, often dropping or breaking things.|I'm so clumsy, I broke another glass.
+colleague|n|A person you work with.|I'm having lunch with a colleague.
+commute|v|To travel regularly between home and work.|I commute to Paris by train every day.
+compulsory|adj|Something you must do because of a rule or a law.|School is compulsory until the age of sixteen.
+conceal|v|To hide something carefully.|She couldn't conceal her disappointment.
+confess|v|To admit that you did something wrong.|He confessed to stealing the money.
+consistent|adj|Always behaving or happening in the same way.|She's been very consistent in her work.
+cope|v|To deal successfully with a difficult situation.|How do you cope with so much stress?
+crawl|v|To move on your hands and knees, like a baby.|The baby is starting to crawl.
+crucial|adj|Extremely important, because other things depend on it.|The next few days are crucial.
+cynical|adj|Believing that people are only interested in themselves.|He's cynical about politicians.
+dawn|n|The time early in the morning when light first appears.|We left at dawn.
+decent|adj|Of a good enough standard; or honest and polite.|I need a decent night's sleep.
+deceive|v|To make someone believe something that is not true.|He deceived everyone with his lies.
+defeat|v|To win against someone in a fight, a game or an election.|France defeated Brazil in the final.
+deliberately|adv|Intentionally; not by accident.|She deliberately ignored me.
+demanding|adj|Needing a lot of time, energy or attention.|Being a nurse is a very demanding job.
+dense|adj|Having a lot of things or people very close together.|The forest was dense and dark.
+despise|v|To hate and have no respect for someone.|She despises people who lie.
+detect|v|To notice or discover something that is not easy to see.|The test can detect the disease early.
+determined|adj|Having a strong wish to do something, and not letting anything stop you.|She is determined to win.
+dilemma|n|A situation where you must make a difficult choice between two options.|I'm in a dilemma about which job to take.
+dim|adj|Not bright.|The light in the room was very dim.
+disguise|n|Clothes or make-up that you wear so that people do not recognise you.|The thief wore a clever disguise.
+dismiss|v|To refuse to consider an idea; or to remove someone from their job.|She dismissed my suggestion immediately.
+disrupt|v|To stop something from continuing normally.|The strike disrupted train services.
+distract|v|To take someone's attention away from what they are doing.|Don't distract me while I'm driving.
+donate|v|To give money or goods to help a person or an organisation.|She donated her old clothes to charity.
+dread|v|To feel very worried about something that is going to happen.|I dread going to the dentist.
+drought|n|A long period with no rain, when there is not enough water.|The drought killed most of the crops.
+elegant|adj|Beautiful and stylish in a simple way.|She wore an elegant black dress.
+embrace|v|To hold someone tightly in your arms; or to accept an idea with enthusiasm.|They embraced at the airport.
+enhance|v|To improve the quality or value of something.|Good lighting can enhance a photograph.
+estimate|v|To guess the size, value or cost of something.|They estimate that the work will take two weeks.
+exaggerate|v|To describe something as bigger, better or worse than it really is.|Don't exaggerate, it wasn't that bad.
+exceed|v|To be more than a particular number or amount.|Don't exceed the speed limit.
+exhausting|adj|Making you extremely tired.|Looking after twins is exhausting.
+exotic|adj|Unusual and exciting because it comes from a distant country.|We ate some exotic fruit in Thailand.
+explode|v|To burst suddenly and violently, like a bomb.|The car exploded after the crash.
+fabulous|adj|Extremely good; wonderful.|We had a fabulous time in Rome.
+fierce|adj|Violent, strong and a little frightening.|There was a fierce storm last night.
+flaw|n|A fault or weakness in something or someone.|The only flaw in his plan was the cost.
+flee|v|To run away from danger.|Thousands of people fled the war.
+flexible|adj|Able to bend easily; or able to change easily.|I have flexible working hours.
+frankly|adv|Honestly and directly.|Frankly, I don't care.
+furious|adj|Extremely angry.|My mother was furious when she saw the mess.
+gasp|v|To breathe in suddenly and loudly because of surprise or pain.|The audience gasped when he fell.
+gaze|v|To look at something for a long time, often without thinking.|She gazed out of the window.
+genuine|adj|Real; not fake.|Is this a genuine diamond?
+gloomy|adj|Dark and sad, without hope.|It was a cold, gloomy day.
+grasp|v|To hold something firmly; or to understand something.|I couldn't grasp what he meant.
+grief|n|Very great sadness, especially after someone dies.|She was full of grief after her father's death.
+grin|n|A wide smile.|He had a big grin on his face.
+harm|n|Physical or mental damage or injury.|A little rain never did anyone any harm.
+hilarious|adj|Extremely funny.|The film was hilarious, we laughed all night.
+hint|n|A small piece of help or information that you give indirectly.|Give me a hint, I can't guess it.
+hollow|adj|Having an empty space inside.|The old tree is hollow.
+hug|n|The act of putting your arms around someone to show love or friendship.|She gave me a big hug.
+humble|adj|Not proud; not thinking you are better than others.|Despite his success, he stayed humble.
+identical|adj|Exactly the same.|The two sisters are identical twins.
+ignorant|adj|Not having knowledge or information about something.|I'm totally ignorant about football.
+imply|v|To suggest something without saying it directly.|Are you implying that I'm lying?
+impulsive|adj|Doing things suddenly, without thinking about the results.|It was an impulsive decision to quit my job.
+inevitable|adj|Certain to happen; impossible to avoid.|Change is inevitable.
+inherit|v|To receive money or property from someone who has died.|She inherited a house from her aunt.
+insult|n|A rude remark that is meant to hurt someone.|That's an insult to my intelligence!
+interfere|v|To get involved in a situation where you are not wanted.|Please don't interfere in my private life.
+interrupt|v|To stop someone while they are speaking or doing something.|Sorry to interrupt, but dinner is ready.
+irritating|adj|Making you feel annoyed.|He has an irritating habit of clicking his pen.
+keen|adj|Very interested and enthusiastic.|I'm keen to learn more about it.
+leak|n|A small hole through which water or gas escapes; or secret information made public.|There's a leak in the roof.
+legend|n|An old, traditional story that may not be true; or a very famous person.|He's a football legend.
+lengthy|adj|Continuing for a long time, often too long.|After a lengthy discussion, we agreed.
+linger|v|To stay somewhere longer than necessary, or to continue to exist.|The smell of smoke lingered in the room.
+literally|adv|In the real, exact sense of the word.|He was literally jumping with joy.
+litter|n|Paper, cans and other rubbish left on the ground in public places.|The park was full of litter after the concert.
+mature|adj|Behaving in a sensible way, like an adult.|She's very mature for her age.
+mediocre|adj|Not very good; only average.|The food was mediocre and expensive.
+mercy|n|Kindness shown to someone you could punish.|The judge showed no mercy.
+mimic|v|To copy the way someone speaks or moves, often to make people laugh.|He can mimic our teacher perfectly.
+modest|adj|Not talking about your own abilities or success; or not large.|She's very modest about her talent.
+mumble|v|To speak quietly and unclearly.|Don't mumble, I can't understand you.
+naughty|adj|Behaving badly; used for children.|The naughty boy threw his food on the floor.
+neat|adj|Tidy and organised.|Her handwriting is very neat.
+neglect|v|To not give enough care or attention to someone or something.|He neglected his garden and now it's a jungle.
+nightmare|n|A very frightening dream; or a very unpleasant experience.|The journey was a nightmare.
+nuisance|n|Something or someone that annoys you or causes problems.|The noise from the street is a real nuisance.
+obey|v|To do what someone or a rule tells you to do.|The dog always obeys its owner.
+obsessed|adj|Thinking about something all the time.|He's obsessed with his phone.
+odd|adj|Strange or unusual.|It's odd that she didn't call.
+offend|v|To make someone upset or angry by being rude.|I hope I didn't offend you.
+optimistic|adj|Hoping and believing that good things will happen.|I'm optimistic about the future.
+outcome|n|The final result of an action or event.|We're waiting for the outcome of the election.
+outrageous|adj|Very shocking and unacceptable.|The prices in this restaurant are outrageous.
+overlook|v|To not notice something; or to have a view over a place.|Our hotel room overlooked the sea.
+overwhelmed|adj|Having so much work or emotion that you cannot deal with it.|I feel overwhelmed at work.
+peak|n|The top of a mountain; or the highest point of something.|Traffic is at its peak at 8 a.m.
+peel|v|To remove the skin from fruit or vegetables.|Can you peel the potatoes?
+persistent|adj|Continuing to try, even when it is difficult; or continuing for a long time.|I have a persistent cough.
+pessimistic|adj|Expecting that bad things will happen.|Why are you so pessimistic?
+postpone|v|To move an event to a later time.|The match was postponed because of snow.
+precisely|adv|Exactly.|The train leaves at precisely 10:15.
+prejudice|n|An unfair opinion about a group of people, formed without knowing them.|She faced prejudice because of her accent.
+priority|n|The thing that is most important and must be done first.|My family is my priority.
+prompt|adj|Done quickly and without delay.|Thanks for your prompt reply.
+punctual|adj|Arriving or doing something at the right time; never late.|Swiss trains are always punctual.
+quarrel|n|An angry argument between people who know each other.|They had a quarrel about money.
+quit|v|To stop doing something, or to leave a job.|He quit smoking last year.
+rebel|n|A person who fights against authority or rules.|As a teenager, she was a rebel.
+recipe|n|Instructions that tell you how to cook a dish.|Can you give me the recipe for this cake?
+reckless|adj|Doing dangerous things without thinking about the risks.|He was fined for reckless driving.
+refund|n|Money that is given back to you, for example when a product is broken.|I asked for a refund.
+regret|v|To feel sorry about something you did or did not do.|I regret not studying harder.
+relief|n|The good feeling when something unpleasant stops or does not happen.|It was a relief to hear that she was safe.
+reluctant|adj|Not wanting to do something.|He was reluctant to admit his mistake.
+remarkable|adj|Unusual and surprising in a way that people notice.|She made a remarkable recovery.
+resign|v|To officially leave your job.|The minister resigned after the scandal.
+revenge|n|Something you do to hurt someone who hurt you.|He wanted revenge for his brother's death.
+rival|n|A person or group competing against you.|The two companies are rivals.
+rural|adj|Of the countryside, not the town.|She grew up in a rural area.
+scar|n|A mark left on the skin after a wound has healed.|He has a scar on his forehead.
+scent|n|A pleasant smell.|I love the scent of roses.
+seldom|adv|Almost never.|We seldom go to the cinema.
+sensible|adj|Showing good judgement; reasonable.|That's a sensible decision.
+sensitive|adj|Easily upset or hurt; or understanding other people's feelings.|He's very sensitive to criticism.
+shrink|v|To become smaller, especially after washing.|Wash it in cold water or it will shrink.
+shrug|v|To lift your shoulders to show that you don't know or don't care.|She just shrugged and left.
+sincere|adj|Honest and meaning what you say.|Please accept my sincere apologies.
+slip|v|To slide by accident and fall or almost fall.|I slipped on the ice.
+sneeze|v|To suddenly blow air out through your nose, for example when you have a cold.|Dust always makes me sneeze.
+snore|v|To make a loud noise when you breathe while sleeping.|My husband snores all night.
+soak|v|To put something in liquid for a long time; or to make it very wet.|I got soaked in the rain.
+sophisticated|adj|Knowing a lot about culture and fashion; or very advanced and complex.|It's a very sophisticated computer system.
+spare|adj|Extra; not being used.|Do you have a spare pen?
+squeeze|v|To press something firmly from the sides.|Squeeze the lemon over the fish.
+stain|n|A dirty mark that is difficult to remove.|There's a coffee stain on my shirt.
+starving|adj|Very hungry.|I'm starving! When's dinner?
+stingy|adj|Not wanting to spend or give money.|Don't be so stingy, buy her a drink.
+straightforward|adj|Easy to understand or do; or honest and direct.|The instructions are quite straightforward.
+striking|adj|Very unusual or attractive, so you notice it.|She has striking blue eyes.
+subtle|adj|Not obvious; small but important.|There's a subtle difference between the two colours.
+suburb|n|An area where people live on the edge of a city.|They live in a quiet suburb of London.
+sue|v|To take someone to court to get money from them.|She sued the company for unfair dismissal.
+suspicious|adj|Feeling that something is wrong or that someone is not honest.|The police found a suspicious bag at the station.
+sympathetic|adj|Showing that you understand and care about someone's problems.|My boss was very sympathetic when I was ill.
+tempting|adj|Something you want to do or have, even if it is not a good idea.|The cake looks very tempting.
+thorough|adj|Careful and complete, with attention to every detail.|The police did a thorough search.
+thoughtful|adj|Kind and thinking about other people's needs.|What a thoughtful present!
+thrilled|adj|Extremely happy and excited.|I was thrilled to get the job.
+tolerate|v|To accept something unpleasant without complaining.|I can't tolerate rudeness.
+tough|adj|Difficult; or strong and not easily hurt.|It's been a tough week.
+tricky|adj|Difficult and needing care.|That's a tricky question.
+trivial|adj|Not important.|Don't worry about such trivial problems.
+unbearable|adj|Too painful or unpleasant to accept.|The heat was unbearable.
+undoubtedly|adv|Certainly; without any doubt.|She is undoubtedly the best player.
+vanish|v|To disappear suddenly.|The sun vanished behind the clouds.
+vital|adj|Absolutely necessary.|Exercise is vital for good health.
+volunteer|n|A person who does work without being paid.|She works as a volunteer at the hospital.
+wealthy|adj|Rich.|He comes from a wealthy family.
+weary|adj|Very tired, especially after a long time.|We were weary after the long journey.
+wipe|v|To clean something by rubbing it with a cloth.|Please wipe the table.
+witness|n|A person who sees a crime or an accident.|The police are looking for witnesses.
+yawn|v|To open your mouth wide and breathe in, because you are tired or bored.|He yawned during the meeting.
+yearn|v|To want something very much, especially something difficult to get.|She yearned for a quieter life.

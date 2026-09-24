@@ -1,0 +1,165 @@
+# word|pos|clue|example  (A2)
+abroad|adv|In or to a foreign country.|She wants to study abroad next year.
+accept|v|To say yes to something that someone offers you.|He decided to accept the job offer.
+accident|n|Something bad that happens by chance, like a crash on the road.|There was an accident on the motorway this morning.
+achieve|v|To succeed in doing something after a lot of effort.|You can achieve your goals if you work hard.
+admit|v|To agree, often unwillingly, that something bad is true.|He didn't want to admit that he was wrong.
+adventure|n|An exciting and unusual experience, sometimes a bit dangerous.|Travelling across Africa was a real adventure.
+advice|n|An opinion someone gives you about what you should do.|Can you give me some advice about my CV?
+allow|v|To let someone do something; to give permission.|My parents don't allow me to stay out late.
+alone|adj|Without other people.|She lives alone in a small flat.
+ancient|adj|From a time very long ago.|We visited the ancient ruins of Rome.
+annoying|adj|Making you a little angry.|That noise is really annoying.
+anxious|adj|Worried and nervous about something that might happen.|I'm anxious about my exam results.
+appear|v|To start to be seen; or to seem.|A face suddenly appeared at the window.
+appointment|n|A fixed time to meet someone, for example a doctor.|I have a dentist appointment at three.
+argue|v|To speak angrily with someone because you don't agree.|My neighbours argue every night.
+asleep|adj|Sleeping.|The baby is finally asleep.
+avoid|v|To stay away from something or someone, or to try not to do something.|I try to avoid sugar.
+awful|adj|Very bad or unpleasant.|The weather was awful all week.
+bake|v|To cook bread or cakes in an oven.|Let's bake a cake for her birthday.
+bargain|n|Something you buy for much less than its usual price.|This jacket was a real bargain at ten euros.
+belong|v|To be the property of someone.|Does this bag belong to you?
+bill|n|A piece of paper that tells you how much money you must pay, for example in a restaurant.|Can we have the bill, please?
+blanket|n|A thick cover that keeps you warm in bed.|It's cold, take another blanket.
+boil|v|To heat a liquid until it bubbles.|Boil the water before you add the pasta.
+boss|n|The person who is in charge of you at work.|My boss gave me the day off.
+brave|adj|Not afraid of danger or pain.|The brave firefighter saved the child.
+cheap|adj|Costing little money; the opposite of expensive.|The flights were very cheap in January.
+challenge|n|Something difficult that tests your ability.|Learning a new language is a big challenge.
+chance|n|A possibility that something will happen, or an opportunity.|There's a good chance it will rain.
+childhood|n|The time of your life when you are a child.|I had a happy childhood in the countryside.
+choice|n|The act of choosing, or the options you can choose from.|You made the right choice.
+coast|n|The land next to the sea.|We drove along the coast to Nice.
+comfortable|adj|Pleasant to wear, sit on or be in; making you relaxed.|This sofa is really comfortable.
+common|adj|Happening often or found in many places.|Smith is a very common name in England.
+compare|v|To look at two or more things to see how they are similar or different.|Compare the prices before you buy.
+complain|v|To say that you are not happy or satisfied with something.|The customers complain about the slow service.
+confident|adj|Sure of yourself and of your abilities.|She is confident that she will pass the test.
+confused|adj|Not able to understand or think clearly.|I'm confused, can you explain it again?
+continue|v|To keep doing something without stopping.|Please continue, I'm listening.
+crowded|adj|Full of people.|The train was so crowded that I had to stand.
+customer|n|A person who buys things from a shop or a business.|The shop has a lot of customers on Saturdays.
+decide|v|To make a choice after thinking about it.|I can't decide what to wear.
+destroy|v|To damage something so badly that it cannot be used any more.|The fire destroyed the whole forest.
+dessert|n|Sweet food eaten at the end of a meal.|We had ice cream for dessert.
+disappear|v|To go where nobody can see or find it.|My keys seem to disappear every morning.
+disappointed|adj|Sad because something was not as good as you hoped.|I was disappointed with the film.
+discover|v|To find something for the first time.|Who discovered America?
+earn|v|To get money for the work you do.|She earns a good salary.
+effort|n|The physical or mental energy you use to do something.|It takes a lot of effort to learn to swim.
+empty|adj|With nothing or nobody inside.|The fridge is empty, let's go shopping.
+encourage|v|To give someone support and confidence to do something.|My teacher encouraged me to write.
+enormous|adj|Extremely big.|They live in an enormous house.
+escape|v|To get away from a place or a dangerous situation.|The prisoner managed to escape at night.
+exactly|adv|Completely correct, with no difference.|That's exactly what I wanted.
+expect|v|To think that something will probably happen.|I expect it will be cold tomorrow.
+explain|v|To make something clear so that someone can understand it.|Can you explain how this machine works?
+fail|v|To not succeed; for example, to not pass an exam.|He failed his driving test twice.
+familiar|adj|Well known to you; you have seen or heard it before.|Her face looks familiar.
+fear|n|The unpleasant feeling you have when you are in danger.|He has a fear of flying.
+forest|n|A large area covered with trees.|We got lost in the forest.
+fresh|adj|Recently made, picked or produced; not old.|I love the smell of fresh bread.
+frightened|adj|Afraid.|The child was frightened by the storm.
+furniture|n|Tables, chairs, beds and sofas in a room.|We need new furniture for the living room.
+gentle|adj|Kind, calm and soft; not rough.|Be gentle with the baby.
+grateful|adj|Feeling thankful for something someone did for you.|I'm grateful for your help.
+greedy|adj|Always wanting more food, money or things than you need.|Don't be greedy, leave some cake for others.
+guess|v|To give an answer without knowing if it is correct.|Guess how old I am!
+harmful|adj|Causing damage or hurting people.|Smoking is harmful to your health.
+heat|n|The quality of being hot.|I can't sleep in this heat.
+helpful|adj|Useful; ready to help.|Thanks, your advice was very helpful.
+honest|adj|Always telling the truth.|Be honest: do you like my haircut?
+impatient|adj|Not able to wait calmly.|Don't be so impatient, the bus is coming.
+improve|v|To make something better, or to become better.|I want to improve my English.
+include|v|To have something as a part of the whole.|The price includes breakfast.
+insect|n|A very small animal with six legs, like an ant or a fly.|There's an insect in my soup!
+invent|v|To create something new that did not exist before.|Who invented the telephone?
+invite|v|To ask someone to come to a party, a meal or an event.|I want to invite all my friends to my wedding.
+journey|n|A trip from one place to another, especially a long one.|The journey from Paris to Rome takes twelve hours.
+joke|n|A short funny story that makes people laugh.|He always tells the same joke.
+lend|v|To give something to someone for a short time; they will give it back.|Can you lend me ten euros?
+lose|v|To not be able to find something; or to not win.|I always lose my umbrella.
+manage|v|To succeed in doing something difficult; or to be in charge of a business.|I managed to finish on time.
+married|adj|Having a husband or a wife.|They have been married for twenty years.
+mistake|n|Something that is wrong or not correct.|I made a mistake in my email.
+modern|adj|New; using the latest ideas or technology.|They live in a modern apartment.
+nervous|adj|Worried and a little afraid about something.|I'm always nervous before a job interview.
+noisy|adj|Making a lot of loud sounds.|The kids are very noisy today.
+nowadays|adv|At the present time, compared with the past.|Nowadays, everybody has a smartphone.
+offer|v|To ask someone if they would like to have something.|He offered me a cup of coffee.
+opinion|n|What you think or believe about something.|In my opinion, the book is better than the film.
+opportunity|n|A good moment or situation to do something.|This job is a great opportunity for you.
+opposite|adj|Completely different; on the other side.|Hot is the opposite of cold.
+pack|v|To put your things in a bag or a suitcase for a trip.|I need to pack for my holiday.
+passenger|n|A person travelling in a car, bus, train or plane who is not the driver.|The plane had 200 passengers on board.
+patient|adj|Able to wait calmly without getting annoyed.|Be patient, it takes time to learn.
+peaceful|adj|Quiet and calm.|The village is so peaceful at night.
+perfect|adj|So good that it cannot be better.|The weather was perfect for a picnic.
+permission|n|When someone says you are allowed to do something.|You need permission to park here.
+pleasant|adj|Nice and enjoyable.|We had a pleasant evening with friends.
+polite|adj|Behaving in a way that shows respect for others, saying "please" and "thank you".|It's polite to say thank you.
+popular|adj|Liked by many people.|This café is very popular with students.
+pour|v|To make a liquid flow from a container, like water from a bottle.|Can you pour me some water?
+prefer|v|To like one thing more than another.|I prefer tea to coffee.
+prepare|v|To get something ready.|I need to prepare for tomorrow's meeting.
+prevent|v|To stop something from happening.|Washing your hands can prevent illness.
+promise|v|To say that you will certainly do something.|I promise I'll call you tonight.
+proud|adj|Feeling pleased about something you or someone close to you did.|I'm so proud of you!
+pull|v|To move something towards you.|Pull the door, don't push it.
+purpose|n|The reason why something is done or made.|What is the purpose of your visit?
+quite|adv|Fairly, but not very.|The film was quite good.
+receive|v|To get something that someone gives or sends you.|Did you receive my letter?
+recently|adv|Not long ago.|I recently moved to a new flat.
+relax|v|To rest and become calm, without worry.|I like to relax with a good book.
+remind|v|To make someone remember something.|Remind me to buy milk.
+rent|n|Money you pay every month to live in a flat or a house that is not yours.|The rent here is very high.
+repair|v|To fix something that is broken.|Can you repair my bike?
+replace|v|To put something new in the place of something old or broken.|I need to replace my phone's battery.
+retire|v|To stop working, usually because you are old.|My father will retire next year.
+roof|n|The top part of a building that covers it.|There's a cat on the roof.
+safe|adj|Not in danger.|Is it safe to walk here at night?
+salary|n|The money you receive for your job every month.|She has a good salary.
+scared|adj|Afraid.|I'm scared of spiders.
+search|v|To look carefully for something.|The police searched the house.
+seem|v|To appear to be.|You seem tired today.
+shout|v|To say something very loudly.|Don't shout, I can hear you.
+silence|n|Complete quiet; no sound.|There was a long silence after his question.
+silly|adj|Not serious or not sensible.|Don't be silly, I'm not angry.
+similar|adj|Almost the same, but not exactly.|Our dresses are very similar.
+smooth|adj|Completely flat, without holes or bumps.|The baby's skin is very smooth.
+soft|adj|Not hard when you touch it.|This pillow is so soft.
+steal|v|To take something that is not yours without permission.|Someone tried to steal my bike last night.
+stomach|n|The part of your body where food goes after you eat it.|I have a pain in my stomach.
+storm|n|Very bad weather with strong wind, rain and often thunder.|The storm destroyed many trees.
+stranger|n|A person you don't know.|Don't talk to strangers.
+succeed|v|To do what you tried to do.|She succeeded in passing all her exams.
+suddenly|adv|Quickly and without warning.|Suddenly, the lights went out.
+suggest|v|To give an idea for someone to think about.|I suggest we take a taxi.
+surprised|adj|Feeling that something is unexpected.|I was surprised to see him at the party.
+survive|v|To continue to live after an accident or a dangerous situation.|Nobody survived the crash.
+swallow|v|To make food or drink go down your throat.|Chew your food before you swallow it.
+talent|n|A natural ability to do something well.|She has a real talent for music.
+temperature|n|How hot or cold something is.|The temperature dropped below zero.
+thief|n|A person who steals.|The thief took my wallet.
+thirsty|adj|Wanting to drink.|I'm thirsty, is there any water?
+tidy|adj|Clean and organised, with everything in its place.|Keep your room tidy!
+tradition|n|Something that people have done in the same way for a very long time.|It's a family tradition to eat together at Christmas.
+traffic|n|The cars, buses and trucks on a road.|There's a lot of traffic in the morning.
+trouble|n|Problems or difficulties.|I had trouble finding the hotel.
+truth|n|The real facts about something.|Tell me the truth.
+twice|adv|Two times.|I've been to Rome twice.
+unfortunately|adv|Sadly; used when something bad happens.|Unfortunately, the shop was closed.
+upset|adj|Unhappy and worried because something bad happened.|She was upset after the argument.
+useful|adj|Helping you to do something.|A map is very useful in a new city.
+village|n|A very small town in the countryside.|My grandmother lives in a small village.
+wallet|n|A small flat case for your money and cards.|I left my wallet at home.
+wedding|n|The ceremony where two people get married.|We are going to a wedding in June.
+weight|n|How heavy someone or something is.|The doctor checked my weight.
+wet|adj|Covered with water; not dry.|My hair is still wet.
+whole|adj|All of something; complete.|She ate the whole pizza.
+wide|adj|Large from one side to the other.|The river is very wide here.
+wild|adj|Living in nature, not with people.|We saw wild horses in the mountains.
+wise|adj|Having a lot of experience and good judgement.|My grandfather is a very wise man.
+worried|adj|Unhappy because you think something bad might happen.|I'm worried about my exam.
+worse|adj|More bad; less good.|The weather is worse than yesterday.

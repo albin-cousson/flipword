@@ -1,0 +1,171 @@
+# word|pos|clue|example  (A1)
+afraid|adj|Feeling fear, for example of big dogs or of the dark.|My little brother is afraid of the dark.
+afternoon|n|The part of the day between lunch and the evening.|We play football every Saturday afternoon.
+airport|n|The place where planes arrive and leave.|Our flight leaves the airport at nine.
+angry|adj|How you feel when someone is unfair or rude to you.|Dad was angry because I broke his phone.
+animal|n|A living thing that is not a plant, like a cat, a fish or a bird.|The elephant is my favourite animal.
+answer|n|What you say or write after someone asks you a question.|I don't know the answer to question five.
+apple|n|A round fruit, red or green, that grows on a tree.|She eats an apple every morning.
+arrive|v|To come to a place at the end of a journey.|The train will arrive at six o'clock.
+aunt|n|The sister of your mother or your father.|My aunt lives in London with her two cats.
+autumn|n|The season after summer, when the leaves fall from the trees.|In autumn the park is orange and brown.
+baby|n|A very young child who cannot walk or talk yet.|The baby is sleeping, so please be quiet.
+bag|n|You carry your things in it, for example books or shopping.|I put my keys in my bag.
+bank|n|A place where people keep their money.|I need to go to the bank to get some cash.
+bathroom|n|The room where you wash, with a shower or a bath.|The bathroom is on the left, next to the kitchen.
+beach|n|The area of sand next to the sea.|We lay on the beach all afternoon.
+beautiful|adj|Very nice to look at.|What a beautiful view from the mountain!
+bed|n|You sleep on it at night.|I go to bed at eleven.
+begin|v|To start doing something.|The film will begin in five minutes.
+bird|n|An animal with feathers and wings; most of them can fly.|A small bird is singing in the tree.
+birthday|n|The day of the year when you were born; people often give you presents.|Happy birthday! How old are you today?
+boring|adj|Not interesting at all; it makes you want to sleep.|The lesson was so boring that I fell asleep.
+borrow|v|To take something that belongs to someone else and give it back later.|Can I borrow your pen for a minute?
+bottle|n|A container for water, milk or wine, with a thin top.|He drank a whole bottle of water after the run.
+brain|n|The part inside your head that you use to think.|Your brain needs sleep to work well.
+bread|n|A basic food made from flour and water, baked in an oven.|I buy fresh bread every morning.
+breakfast|n|The first meal of the day.|I have coffee and toast for breakfast.
+bridge|n|It goes over a river or a road so you can cross it.|We walked across the old bridge.
+bright|adj|Full of light, or with a strong, shiny colour.|The room is very bright in the morning.
+brother|n|A boy or man who has the same parents as you.|My brother is two years older than me.
+build|v|To make something like a house or a wall by putting parts together.|They want to build a new school here.
+busy|adj|Having a lot of things to do and no free time.|I'm very busy this week, sorry.
+buy|v|To get something by paying money for it.|I want to buy new shoes.
+careful|adj|Paying attention so that nothing bad happens.|Be careful, the floor is wet!
+carry|v|To hold something and take it with you while you move.|Can you help me carry these boxes?
+celebrate|v|To do something special and happy for an important day.|We celebrate the new year with fireworks.
+chair|n|A seat for one person, with a back and usually four legs.|Please take a chair and sit down.
+cheese|n|A food made from milk; it can be soft or hard, like brie or cheddar.|Would you like some cheese with your bread?
+child|n|A young person, not yet an adult.|She has one child, a boy of seven.
+choose|v|To decide which one you want from several things.|You can choose any cake you like.
+city|n|A big and important town where many people live.|Paris is a beautiful city.
+clean|adj|Not dirty.|Put on a clean shirt for the party.
+clever|adj|Quick to learn and understand things.|She is very clever; she speaks four languages.
+climb|v|To go up something, like stairs, a tree or a mountain, using your hands and feet.|The children love to climb trees.
+clock|n|It is on the wall or table and shows you the time.|The clock in the kitchen is five minutes fast.
+clothes|n|Things you wear, like shirts, trousers and dresses.|I need new clothes for my new job.
+cloud|n|A white or grey shape in the sky, made of water.|There isn't a single cloud in the sky today.
+coat|n|A warm piece of clothing that you wear over your other clothes outside.|Take your coat, it's cold outside.
+cold|adj|With a low temperature; the opposite of hot.|The water in the sea is too cold for me.
+collect|v|To bring together many things of the same type, as a hobby.|My uncle likes to collect old stamps.
+cook|v|To prepare food by heating it.|My father likes to cook on Sundays.
+corner|n|The point where two walls or two streets meet.|The bakery is on the corner of the street.
+cousin|n|The child of your aunt or uncle.|My cousin and I are the same age.
+cry|v|To have tears falling from your eyes, because you are sad or hurt.|The baby starts to cry when he is hungry.
+cup|n|A small container with a handle; you drink tea or coffee from it.|Would you like a cup of tea?
+dangerous|adj|Something that can hurt you or kill you.|It is dangerous to swim here.
+dark|adj|With little or no light.|It gets dark early in winter.
+daughter|n|Someone's female child.|Their daughter is a doctor.
+delicious|adj|Tasting very good.|This chocolate cake is delicious!
+describe|v|To say what someone or something is like.|Can you describe the man you saw?
+dictionary|n|A book or app that tells you what words mean.|Look up the word in a dictionary.
+different|adj|Not the same.|My sister and I are very different.
+difficult|adj|Not easy; you need a lot of effort to do it.|This exercise is difficult.
+dinner|n|The main meal of the day, usually in the evening.|We have dinner at eight.
+dirty|adj|Not clean; covered with mud or marks.|Your shoes are dirty, take them off.
+dream|n|The images and stories you see in your head while you sleep.|I had a strange dream last night.
+drink|v|To take water, juice or coffee into your mouth and swallow it.|You should drink more water.
+dry|adj|Without water; not wet.|Are my socks dry yet?
+early|adj|Before the usual or expected time.|I was early, so I waited in the café.
+easy|adj|Not difficult.|The test was really easy.
+enjoy|v|To like doing something and have a good time.|I enjoy reading in the garden.
+evening|n|The part of the day between the afternoon and the night.|What are you doing this evening?
+expensive|adj|Costing a lot of money.|This restaurant is too expensive for me.
+famous|adj|Known by a lot of people.|She wants to be a famous singer.
+farm|n|Land and buildings where people grow food and keep animals.|My grandparents have a farm with cows.
+fast|adj|Moving or happening quickly.|This car is very fast.
+feel|v|To have an emotion or a sensation, like happy, tired or cold.|I feel tired today.
+find|v|To see or get something that you were looking for.|I can't find my keys.
+finish|v|To come to the end of something.|I have to finish my homework before dinner.
+flower|n|The coloured part of a plant, like a rose or a tulip.|He gave her a flower for her birthday.
+forget|v|To not remember something.|Don't forget to call your mother.
+free|adj|Costing no money; or not busy.|The museum is free on Sundays.
+friend|n|A person you know well and like to spend time with.|Tom is my best friend.
+funny|adj|Making you laugh.|He told a very funny story.
+garden|n|The land next to a house where people grow flowers or vegetables.|We eat outside in the garden in summer.
+gift|n|Something you give to someone, for example on their birthday.|Thank you for the lovely gift!
+glasses|n|You wear them on your nose to see better.|I can't read without my glasses.
+grass|n|The green plants that cover parks and gardens.|The children are playing on the grass.
+grow|v|To become bigger or taller.|Children grow very fast.
+guest|n|A person you invite to your home or to a party.|We have ten guests for dinner tonight.
+habit|n|Something you do often, almost without thinking.|Biting your nails is a bad habit.
+happy|adj|Feeling good and pleased.|I'm so happy to see you!
+healthy|adj|Good for your body; or not ill.|Fruit and vegetables are healthy.
+heavy|adj|Weighing a lot; difficult to carry.|This suitcase is very heavy.
+hide|v|To put something or yourself in a place where no one can see it.|The cat likes to hide under the bed.
+hill|n|An area of high land, smaller than a mountain.|Our house is at the top of the hill.
+holiday|n|Time when you don't work or go to school, often to travel.|We are going to Spain on holiday.
+homework|n|Work that a teacher gives you to do at home.|I have a lot of homework tonight.
+hope|v|To want something to happen and think it is possible.|I hope it doesn't rain tomorrow.
+hospital|n|A building where doctors and nurses take care of sick people.|She works at the hospital as a nurse.
+hungry|adj|Wanting to eat.|I'm hungry, let's have lunch.
+husband|n|The man a woman is married to.|Her husband is a teacher.
+idea|n|A plan or thought that comes to your mind.|Going to the beach is a great idea!
+important|adj|Having a big value or effect; you must pay attention to it.|It's important to sleep well.
+island|n|A piece of land with water all around it.|Corsica is a French island.
+job|n|The work you do regularly to earn money.|She has a new job in a bank.
+key|n|A small piece of metal that opens a door or a lock.|I lost the key to my flat.
+kitchen|n|The room where you prepare and cook food.|Mum is in the kitchen making lunch.
+knife|n|A tool with a sharp edge, used for cutting.|You need a sharp knife to cut the bread.
+language|n|A system of words that people use to speak and write, like English or French.|How many languages do you speak?
+late|adj|After the usual or expected time.|Sorry I'm late, I missed the bus.
+lazy|adj|Not wanting to work or make any effort.|I feel lazy on Sunday mornings.
+learn|v|To get new knowledge or a new skill.|I want to learn to play the guitar.
+library|n|A place where you can read or borrow books.|I study at the library after school.
+listen|v|To pay attention to sounds or to what someone says.|I like to listen to music on the bus.
+lonely|adj|Sad because you are alone and have no friends around.|She felt lonely in the new city.
+lucky|adj|Having good things happen by chance.|You're lucky, you won the game!
+lunch|n|The meal you eat in the middle of the day.|Let's have lunch together tomorrow.
+meal|n|Breakfast, lunch or dinner: a time when you eat food.|Dinner is my favourite meal of the day.
+meet|v|To see someone and talk to them, by plan or by chance.|Let's meet in front of the cinema.
+message|n|A short text or piece of information you send to someone.|I sent you a message this morning.
+money|n|Coins and notes that you use to buy things.|I don't have enough money for a new car.
+mountain|n|A very high hill, like the Alps.|We climbed the mountain in five hours.
+mouth|n|The part of your face that you use to eat and speak.|Don't talk with your mouth full.
+neighbour|n|A person who lives next to you or near you.|Our neighbour has a big dog.
+never|adv|Not at any time.|I never drink coffee after six.
+noise|n|A loud sound, often unpleasant.|The noise from the street kept me awake.
+often|adv|Many times.|I often go running before work.
+parent|n|Your mother or your father.|My parents live in Lyon.
+pay|v|To give money for something you buy.|Can I pay with my card?
+pocket|n|A small bag sewn into clothes, where you can put your keys or phone.|My phone is in my pocket.
+poor|adj|Having very little money.|He was poor when he was young.
+price|n|How much money you must pay for something.|The price of this jacket is 80 euros.
+problem|n|A difficult situation that you need to solve.|We have a problem with the car.
+quiet|adj|Making very little noise.|The library is very quiet.
+rain|n|Water that falls from the clouds.|Take an umbrella, the rain is coming.
+remember|v|To keep something in your mind; not forget it.|I can't remember her name.
+rich|adj|Having a lot of money.|He became rich after selling his company.
+river|n|Water that flows across the land to the sea, like the Seine.|We had a picnic next to the river.
+rude|adj|Not polite; saying or doing things that hurt people.|It's rude to look at your phone during dinner.
+sad|adj|Unhappy.|She was sad when her cat died.
+sell|v|To give something to someone in exchange for money.|They want to sell their old house.
+shy|adj|Nervous and quiet when you meet new people.|He is too shy to speak in class.
+sick|adj|Ill; not well.|I stayed home because I was sick.
+sleep|v|To rest at night with your eyes closed.|I usually sleep eight hours.
+smile|n|The happy face you make when your mouth curves up.|She has a beautiful smile.
+soon|adv|In a short time from now.|See you soon!
+spend|v|To use money to buy things, or to use time doing something.|I spend a lot of money on books.
+spring|n|The season after winter, when flowers start to grow.|The trees are green again in spring.
+strong|adj|Having a lot of power in your body.|You need to be strong to carry that.
+sweet|adj|Tasting of sugar.|This tea is too sweet.
+tall|adj|Of more than average height, like a basketball player.|My brother is very tall.
+tired|adj|Needing rest or sleep.|I'm tired after the long day.
+together|adv|With each other.|Let's do it together.
+tomorrow|adv|The day after today.|See you tomorrow morning.
+tooth|n|One of the hard white things in your mouth that you use to bite.|I broke a tooth on a nut.
+ugly|adj|Not nice to look at; the opposite of beautiful.|What an ugly building!
+umbrella|n|You hold it over your head when it rains.|Don't forget your umbrella.
+uncle|n|The brother of your mother or father.|My uncle taught me to fish.
+usually|adv|In most cases; normally.|I usually take the bus to work.
+wait|v|To stay in a place until someone comes or something happens.|Wait for me here, please.
+wake|v|To stop sleeping.|I wake up at seven every day.
+warm|adj|A little hot, in a pleasant way.|It's warm and sunny today.
+weather|n|Sun, rain, wind or snow: what it is like outside.|The weather is beautiful today.
+weekend|n|Saturday and Sunday.|What are you doing this weekend?
+wife|n|The woman a man is married to.|His wife works in a hospital.
+window|n|A glass opening in a wall that lets light in.|Can you open the window? It's hot.
+winter|n|The coldest season of the year.|It often snows in winter.
+wrong|adj|Not correct.|Sorry, I dialled the wrong number.
+yesterday|adv|The day before today.|I saw her yesterday at the station.
+young|adj|Having lived for only a short time; not old.|She is too young to drive.

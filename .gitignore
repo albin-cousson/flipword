@@ -1,0 +1,30 @@
+# Gradle
+.gradle/
+build/
+**/build/
+.kotlin/
+
+# Android / IDE
+local.properties
+*.iml
+.idea/
+.cxx/
+captures/
+*.log
+.externalNativeBuild/
+
+# Signing — never commit the keystore or its passwords
+keystore.properties
+*.jks
+*.keystore
+
+# APK outputs
+*.apk
+*.aab
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/

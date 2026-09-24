@@ -1,0 +1,146 @@
+# word|pos|clue|example  (C1)
+alleviate|v|To make pain, suffering or a problem less severe.|The medicine should alleviate the pain.
+apprehensive|adj|Slightly worried or afraid about something that is going to happen.|I felt apprehensive about the operation.
+apt|adj|Suitable for the situation; or likely to do something.|That's an apt description of him.
+avid|adj|Very keen and enthusiastic about a hobby.|He's an avid reader of science fiction.
+beforehand|adv|Before a particular event; in advance.|Let me know beforehand if you're coming.
+benign|adj|Kind and gentle; or, for a tumour, not dangerous.|Luckily, the tumour was benign.
+bliss|n|Perfect happiness.|A week on the beach was pure bliss.
+bribe|n|Money or a gift offered to someone so that they do something dishonest for you.|The official was accused of taking bribes.
+candid|adj|Honest and direct, even when the truth is unpleasant.|She gave a candid interview about her illness.
+cite|v|To mention something as an example or as proof; or to quote a source.|He cited three studies to support his argument.
+claustrophobic|adj|Afraid of small, closed spaces; or describing a place that feels too small.|The tiny office felt claustrophobic.
+clutter|n|A lot of objects in an untidy state, filling a space.|Clear the clutter off your desk.
+collaborate|v|To work together with others on a project.|The two universities collaborate on research.
+comply|v|To obey a rule, an order or a request.|All products must comply with safety standards.
+conform|v|To behave in the same way as most people, or to follow rules.|Teenagers often feel pressure to conform.
+conscientious|adj|Careful and determined to do your work well.|She's a conscientious student.
+constraint|n|Something that limits what you can do.|We're working under time constraints.
+crave|v|To want something very strongly.|I always crave chocolate in the afternoon.
+credible|adj|Able to be believed or trusted.|The witness was not credible.
+crude|adj|Simple and not skilfully made; or rude and offensive.|They built a crude shelter out of branches.
+crumble|v|To break into very small pieces; or to slowly fail.|The old wall is starting to crumble.
+cynicism|n|The belief that people are only motivated by their own interests.|There is a lot of cynicism about politics.
+daunting|adj|Making you feel nervous or less confident because it seems very difficult.|Starting a new job abroad can be daunting.
+depict|v|To show or describe something in a picture or in words.|The painting depicts a battle scene.
+detest|v|To hate something or someone very much.|I detest people who are cruel to animals.
+detrimental|adj|Causing harm or damage.|Smoking is detrimental to your health.
+discard|v|To throw something away because you no longer want it.|Discard the outer leaves of the cabbage.
+disdain|n|The feeling that someone or something is not good enough to deserve your respect.|She looked at the cheap wine with disdain.
+dismal|adj|Sad and without hope; or very bad.|The team's performance was dismal.
+diversity|n|A range of many different types of people or things.|The city is famous for its cultural diversity.
+drawback|n|A disadvantage or a problem.|The only drawback is the price.
+durable|adj|Able to last a long time without breaking.|These boots are very durable.
+eccentric|adj|Strange or unusual in behaviour, in a way that is often amusing.|My eccentric uncle keeps twelve cats.
+effortless|adj|Needing no effort, or seeming to.|She makes dancing look effortless.
+elaborate|adj|Having many parts or details; carefully planned.|They made elaborate plans for the wedding.
+elusive|adj|Difficult to find, catch or remember.|Success remained elusive for years.
+embark|v|To start something new and important; or to get on a ship.|She embarked on a new career.
+envisage|v|To imagine something as a future possibility.|I don't envisage any problems.
+evoke|v|To bring a feeling or a memory into your mind.|The smell evoked memories of my childhood.
+exert|v|To use power, influence or effort to make something happen.|Parents exert a strong influence on their children.
+exuberant|adj|Full of energy, excitement and happiness.|The exuberant fans celebrated in the streets.
+fatigue|n|Extreme tiredness.|He was suffering from fatigue after the trip.
+flatter|v|To praise someone too much, often to get something from them.|Stop flattering me, I know what you want.
+flourish|v|To grow or develop successfully.|Her business is flourishing.
+forfeit|v|To lose something because you broke a rule.|The team had to forfeit the match.
+gadget|n|A small, clever tool or machine.|His kitchen is full of useless gadgets.
+gruelling|adj|Extremely tiring and difficult.|It was a gruelling ten-hour climb.
+gruesome|adj|Extremely unpleasant and shocking, usually involving death or injury.|The police made a gruesome discovery.
+haggle|v|To argue about the price of something before buying it.|Tourists often haggle in the market.
+harass|v|To annoy or trouble someone again and again.|She was harassed by a colleague.
+hostile|adj|Unfriendly and ready to argue or fight.|The crowd was hostile to the speaker.
+hypocrite|n|A person who says they have certain beliefs but acts in the opposite way.|He calls himself green but drives a huge car — what a hypocrite!
+immense|adj|Extremely large or great.|The project was an immense success.
+impede|v|To slow down or block progress.|Heavy snow impeded the rescue.
+inexplicable|adj|Impossible to explain or understand.|For some inexplicable reason, the car wouldn't start.
+ingenious|adj|Very clever and original.|What an ingenious idea!
+inherent|adj|Being a natural and permanent part of something.|There are risks inherent in any sport.
+insecure|adj|Not confident about yourself; or not safe.|She feels insecure about her appearance.
+insightful|adj|Showing a clear and deep understanding of something.|She made some insightful comments.
+intuition|n|The ability to know something without thinking about it or having proof.|My intuition told me he was lying.
+irony|n|A situation that is strange or funny because it is the opposite of what you expect.|The irony is that the fire station burned down.
+juvenile|adj|Of young people; or childish and silly.|Stop being so juvenile!
+legacy|n|Something that is left or handed down by someone after they die or leave.|The war left a legacy of hate.
+lethargic|adj|Having little energy; not wanting to do anything.|The heat makes me feel lethargic.
+ludicrous|adj|So unreasonable that it is funny.|It's ludicrous to charge 20 euros for parking.
+marvel|v|To feel great surprise and admiration.|We marvelled at the beauty of the landscape.
+meaningless|adj|Having no purpose, importance or sense.|Without love, life feels meaningless.
+methodical|adj|Doing things in a careful and organised way.|She's very methodical in her work.
+mingle|v|To move around and talk to different people at a party.|The host mingled with her guests.
+monotonous|adj|Boring because it never changes.|It's a monotonous job.
+naive|adj|Believing too easily that people are good, because you lack experience.|It was naive of me to trust him.
+negligible|adj|So small that it is not important.|The difference in price is negligible.
+nostalgic|adj|Feeling happy and a little sad when you think about the past.|Old photos make me nostalgic.
+notable|adj|Important and deserving attention.|The town is notable for its beautiful church.
+numb|adj|Unable to feel anything, for example because of cold.|My fingers were numb with cold.
+oblige|v|To force someone to do something, by law or duty; or to help someone.|The law obliges employers to provide safety training.
+obscure|adj|Not well known; or not clear and difficult to understand.|The film is based on an obscure novel.
+offspring|n|The children or young of a person or an animal.|The bird feeds its offspring for weeks.
+outset|n|The beginning.|I told you at the outset that it would be hard.
+peasant|n|A poor farmer who works on a small piece of land, especially in the past.|The peasants worked for the lord of the castle.
+pertinent|adj|Relating directly to the subject being discussed.|She asked some very pertinent questions.
+pioneer|n|One of the first people to do something new.|She was a pioneer in computer science.
+placid|adj|Calm and not easily excited or upset.|The horse is very placid.
+plausible|adj|Seeming likely to be true.|His explanation sounded plausible.
+plummet|v|To fall very quickly and suddenly.|Prices plummeted after the scandal.
+portray|v|To show or describe someone or something in a particular way.|The film portrays him as a hero.
+precision|n|The quality of being very exact and accurate.|The surgery was carried out with great precision.
+predecessor|n|The person who had a job before the current person.|She is much better than her predecessor.
+profound|adj|Very great or intense; or showing deep understanding.|The book had a profound effect on me.
+prolific|adj|Producing a lot of something, like books or goals.|He was a prolific writer.
+provoke|v|To cause a reaction, especially an angry one.|His comments provoked anger.
+quest|n|A long search for something difficult to find.|Their quest for gold took them to Alaska.
+quirky|adj|Unusual in an interesting and attractive way.|The café has a quirky interior.
+rapport|n|A friendly relationship in which people understand each other well.|She has a great rapport with her students.
+reassure|v|To say something to make someone feel less worried.|The doctor reassured me that it was nothing serious.
+relinquish|v|To give up power, control or a right, often unwillingly.|He refused to relinquish control of the company.
+reminisce|v|To talk or think about pleasant events in your past.|We sat and reminisced about our school days.
+resent|v|To feel angry because you think something is unfair.|She resented having to work at weekends.
+resilient|adj|Able to recover quickly from difficulties.|Children are often very resilient.
+respite|n|A short break from something difficult or unpleasant.|The rain gave us a brief respite from the heat.
+robust|adj|Strong and healthy; or strongly made.|The economy is fairly robust.
+ruthless|adj|Not caring if you hurt other people to get what you want.|He's a ruthless businessman.
+sacrifice|n|The act of giving up something valuable for a more important reason.|Her parents made many sacrifices for her education.
+sarcastic|adj|Saying the opposite of what you mean, to criticise or be funny.|"Oh, great," he said in a sarcastic voice.
+scorn|n|A strong feeling that someone or something is stupid or has no value.|She treated my suggestion with scorn.
+scrutiny|n|Careful and detailed examination.|The plan is under close scrutiny.
+sedentary|adj|Involving a lot of sitting and little exercise.|A sedentary lifestyle is bad for your health.
+sentimental|adj|Connected with feelings and memories rather than practical value.|This old watch has great sentimental value.
+smug|adj|Too pleased with yourself.|He had a smug smile after winning.
+spacious|adj|Having a lot of space.|The flat is bright and spacious.
+speculate|v|To guess about something without having all the facts.|The press speculated about her private life.
+spontaneous|adj|Happening naturally, without planning.|We took a spontaneous trip to the coast.
+stamina|n|The physical or mental strength to continue doing something for a long time.|Marathon runners need a lot of stamina.
+staggering|adj|Extremely surprising or shocking.|The cost was a staggering two million euros.
+startling|adj|Very surprising, often in a way that worries you.|The report contains some startling facts.
+superficial|adj|Only on the surface; not deep or serious.|He has only a superficial knowledge of the subject.
+sustainable|adj|Able to continue for a long time without damaging the environment.|We need a more sustainable way of life.
+swap|v|To give something and receive something else in exchange.|Can we swap seats?
+tactful|adj|Careful not to say things that upset people.|She gave a tactful reply.
+tangle|n|A mass of hair, string or wire twisted together in a messy way.|My headphones are always in a tangle.
+tedious|adj|Boring and lasting too long.|Filling in forms is so tedious.
+timid|adj|Shy and nervous; lacking confidence.|The timid child hid behind her mother.
+tranquil|adj|Calm and peaceful.|The hotel is set in a tranquil valley.
+trauma|n|A shocking and upsetting experience that affects someone for a long time.|She still suffers from the trauma of the accident.
+turmoil|n|A state of confusion and trouble.|The country was in political turmoil.
+tycoon|n|A very rich and powerful businessperson.|He's a media tycoon.
+unconventional|adj|Different from what most people do or expect.|She has an unconventional approach to teaching.
+upheaval|n|A big change that causes a lot of confusion and trouble.|Moving house is always an upheaval.
+utensil|n|A tool used in the kitchen, like a spoon or a spatula.|Keep your kitchen utensils in a drawer.
+versatile|adj|Able to do many different things or be used in many ways.|She's a versatile actor.
+vertical|adj|Standing or pointing straight up.|The cliff is almost vertical.
+vicious|adj|Violent and cruel; or very dangerous.|He was the victim of a vicious attack.
+vitality|n|Energy and enthusiasm.|She is full of vitality.
+voluntary|adj|Done by choice, not because you must; or done without payment.|Attendance is voluntary.
+voracious|adj|Very eager, wanting a lot of food or information.|She's a voracious reader.
+wary|adj|Careful because you think something might be dangerous.|Be wary of strangers online.
+wicked|adj|Morally very bad; evil.|The wicked queen wanted to kill Snow White.
+wry|adj|Showing that you find a bad situation a little funny.|He gave a wry smile.
+zany|adj|Strange and crazy in a funny way.|He has a zany sense of humour.
+reluctantly|adv|In a way that shows you do not really want to do something.|He reluctantly agreed to help.
+profoundly|adv|Very deeply or strongly.|The film moved me profoundly.
+candidly|adv|Honestly and openly, even about difficult things.|She spoke candidly about her mistakes.
+inherently|adv|As a basic and natural part of something.|No job is inherently boring.
+remotely|adv|Even slightly; also, from a distance.|I'm not remotely interested in football.
+spontaneously|adv|Without planning; naturally, in the moment.|The crowd spontaneously started to sing.

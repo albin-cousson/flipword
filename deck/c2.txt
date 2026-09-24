@@ -1,0 +1,148 @@
+# word|pos|clue|example  (C2)
+abhor|v|To hate something very strongly, usually for moral reasons.|I abhor violence of any kind.
+adept|adj|Very skilled at doing something.|She's adept at solving problems.
+agile|adj|Able to move quickly and easily.|Cats are very agile animals.
+aghast|adj|Shocked and upset.|She stood aghast at the damage.
+allude|v|To mention something in an indirect way.|He alluded to his difficult childhood.
+ambivalent|adj|Having two opposite feelings about something at the same time.|I'm ambivalent about moving to the city.
+amorphous|adj|Having no clear shape or structure.|The plan is still an amorphous idea.
+antidote|n|A substance that stops the effects of a poison; or something that fights a bad situation.|Laughter is the best antidote to stress.
+aptitude|n|A natural ability to do something well.|She has an aptitude for languages.
+arcane|adj|Mysterious and known only by a few people.|The tax rules are completely arcane.
+arduous|adj|Extremely difficult and tiring.|It was an arduous journey across the desert.
+austere|adj|Very plain and simple, without comfort or decoration.|The monks live in austere rooms.
+autonomous|adj|Independent and able to govern itself.|The region became autonomous in 1980.
+banish|v|To send someone away from a place as a punishment; or to get rid of a thought.|Try to banish those negative thoughts.
+belligerent|adj|Unfriendly and wanting to fight or argue.|He became belligerent after a few drinks.
+bereft|adj|Very sad and lonely because someone has died or left; or lacking something.|She was bereft after her husband's death.
+blight|n|Something that spoils or damages things.|Litter is a blight on our beaches.
+bogus|adj|False, but pretending to be real.|He gave a bogus address.
+brevity|n|The quality of being short, or of using few words.|The speech was admired for its brevity.
+brink|n|The edge of a situation where something very bad or very good is about to happen.|The company is on the brink of collapse.
+callous|adj|Not caring at all about other people's suffering.|It was a callous remark.
+cogent|adj|Clear and logical, and therefore convincing.|She made a cogent argument for change.
+colloquial|adj|Used in informal conversation rather than in formal writing.|"Gonna" is a colloquial form of "going to".
+condone|v|To accept or forgive behaviour that is morally wrong.|I cannot condone cheating.
+conjecture|n|An opinion or idea based on incomplete information.|That's pure conjecture — you have no proof.
+consternation|n|A feeling of shock and worry.|The news caused consternation among the staff.
+contemptuous|adj|Showing that you have no respect for someone.|She gave him a contemptuous look.
+contrive|v|To manage to do something difficult, often by being clever or dishonest.|She contrived to meet him "by chance".
+derelict|adj|In very bad condition because it has not been used for a long time.|They bought a derelict farmhouse.
+derision|n|Laughter or remarks that show you think someone is stupid.|His ideas were met with derision.
+diligently|adv|Carefully and with a lot of effort.|She worked diligently on her thesis.
+diminish|v|To become smaller or less important.|The pain will diminish over time.
+disparage|v|To say that someone or something is not important or not good.|He always disparages his colleagues' work.
+disseminate|v|To spread information or ideas widely.|The internet helps to disseminate news quickly.
+ebb|v|To become gradually weaker or smaller; or, for the sea, to move away from the coast.|His strength was slowly ebbing away.
+edifice|n|A large, impressive building; or a complex system of ideas.|The cathedral is a magnificent edifice.
+elated|adj|Extremely happy and excited.|We were elated by the news.
+embody|v|To represent an idea or quality perfectly.|She embodies the spirit of the team.
+emulate|v|To try to be like someone you admire.|He tried to emulate his older brother.
+ephemeral|adj|Lasting for a very short time.|Fame on social media is often ephemeral.
+equilibrium|n|A state of balance.|Yoga helps me find my emotional equilibrium.
+euphemism|n|A polite word or phrase used instead of one that is unpleasant or direct.|"Passed away" is a euphemism for "died".
+euphoria|n|An extremely strong feeling of happiness.|The euphoria of victory lasted for days.
+exude|v|To show a feeling or quality clearly and strongly.|She exudes confidence.
+fallacy|n|A false idea that many people believe.|It's a fallacy that money brings happiness.
+feign|v|To pretend to feel or be something.|He feigned illness to avoid school.
+fluctuate|v|To change often, going up and down.|Prices fluctuate from week to week.
+forlorn|adj|Sad and lonely.|A forlorn dog waited by the door.
+fractious|adj|Easily upset and likely to complain or fight.|The children were tired and fractious.
+frolic|v|To play and move around in a happy, lively way.|Lambs frolicked in the field.
+gauche|adj|Awkward and uncomfortable in social situations.|As a teenager, I was shy and gauche.
+grievance|n|A complaint about something unfair.|Workers have a number of grievances.
+hamper|v|To make it difficult for someone to do something.|Bad weather hampered the search.
+haphazard|adj|Not organised; done without a plan.|The books were arranged in a haphazard way.
+hapless|adj|Unlucky.|The hapless tourist lost his wallet twice.
+haughty|adj|Behaving as if you are better than other people.|She gave me a haughty look.
+hindsight|n|Understanding a situation only after it has happened.|With hindsight, I should have left earlier.
+hinder|v|To make it difficult for something to develop or happen.|The noise hindered my concentration.
+idiosyncrasy|n|A strange or unusual habit belonging to one person.|Everyone has their little idiosyncrasies.
+imperceptible|adj|So small that you can hardly notice it.|The change was almost imperceptible.
+impeccable|adj|Perfect, with no faults.|He has impeccable manners.
+incongruous|adj|Strange because it does not fit well with what is around it.|The modern building looks incongruous in the old village.
+incumbent|n|The person who currently has an official position.|The incumbent won the election again.
+indignant|adj|Angry because you feel you have been treated unfairly.|She was indignant at the accusation.
+indolent|adj|Lazy; not wanting to work.|He was an indolent student.
+inexorable|adj|Impossible to stop or prevent.|The inexorable rise of prices worries everyone.
+infallible|adj|Never wrong; never making mistakes.|Nobody is infallible.
+inscrutable|adj|Impossible to understand or to know what someone thinks.|Her face was inscrutable.
+insular|adj|Interested only in your own group or country, not in new ideas.|It's a very insular community.
+intrinsic|adj|Being a basic part of the nature of something.|Music has an intrinsic value.
+jargon|n|Special words used by a group or profession that others find hard to understand.|The report is full of legal jargon.
+knack|n|A special skill or natural ability.|She has a knack for making people laugh.
+lament|v|To express sadness or regret about something.|Many people lament the loss of the old traditions.
+lassitude|n|Physical or mental tiredness, with no energy.|The heat filled me with lassitude.
+loiter|v|To stand or wait somewhere without any clear purpose.|Teenagers were loitering outside the shop.
+magnanimous|adj|Generous and kind, especially to a rival or someone weaker.|She was magnanimous in victory.
+malice|n|The wish to hurt or upset someone.|He did it out of malice.
+malleable|adj|Easy to shape or to influence.|Gold is a very malleable metal.
+maverick|n|A person who thinks and acts independently, not like others.|He was a maverick in the world of politics.
+meticulous|adj|Paying great attention to every detail.|She keeps meticulous records.
+melancholy|n|A deep feeling of sadness that lasts a long time.|A feeling of melancholy came over him.
+menace|n|A person or thing that is dangerous or annoying.|That dog is a menace to the neighbourhood.
+mundane|adj|Ordinary and not interesting.|I spend my days doing mundane tasks.
+myriad|n|A very large number of things.|There are a myriad of reasons to learn English.
+nascent|adj|Just beginning to exist or develop.|The nascent industry needs support.
+nonchalant|adj|Calm and relaxed, as if you do not care.|He was nonchalant about losing his job.
+nostalgia|n|A happy and slightly sad feeling when you think about the past.|The song filled me with nostalgia.
+oblique|adj|Not direct; or at an angle.|She made an oblique reference to the scandal.
+opaque|adj|Not letting light through; or difficult to understand.|The glass in the bathroom is opaque.
+opulent|adj|Expensive and luxurious.|They stayed in an opulent hotel.
+ostensibly|adv|According to what seems or is said, but perhaps not true.|He was ostensibly there on business.
+painstaking|adj|Done with great care and attention to detail.|The restoration took years of painstaking work.
+paramount|adj|More important than anything else.|Safety is paramount.
+parochial|adj|Only interested in local matters; narrow-minded.|The newspaper has a parochial view of the world.
+pervasive|adj|Present everywhere.|The smell of smoke was pervasive.
+philanthropist|n|A rich person who gives a lot of money to help others.|The hospital was built by a local philanthropist.
+posterity|n|All the people who will live in the future.|The letters were kept for posterity.
+precocious|adj|Showing adult abilities or behaviour at a very young age.|She was a precocious child who read at three.
+prolong|v|To make something last longer.|The treatment can prolong her life.
+prone|adj|Likely to suffer from something or do something bad.|He's prone to headaches.
+proverbial|adj|Well known, as in a common saying.|He's like the proverbial bull in a china shop.
+qualm|n|A feeling of doubt about whether you are doing the right thing.|She had no qualms about lying.
+rapture|n|Extreme happiness and excitement.|The crowd listened in rapture.
+rebuke|v|To speak angrily to someone because they did something wrong.|The teacher rebuked him for being late.
+recluse|n|A person who lives alone and avoids other people.|He became a recluse after his wife died.
+reconcile|v|To make two people friends again after an argument; or to make two ideas agree.|They were finally reconciled after years of silence.
+redundancy|n|The loss of a job because the employer no longer needs you.|There were 200 redundancies at the factory.
+relegate|v|To put someone or something in a lower position.|The team was relegated to the second division.
+remorse|n|A strong feeling of regret for something bad you did.|He showed no remorse for his crime.
+reproach|n|The act of criticising someone, often in a sad way.|She gave him a look of reproach.
+residue|n|A small amount of something that remains after the main part has gone.|There was a sticky residue on the table.
+rhetoric|n|Speech or writing meant to persuade, often not sincere.|His speech was just empty rhetoric.
+rife|adj|Very common; happening everywhere (usually about something bad).|Corruption is rife in the city.
+ruminate|v|To think deeply about something for a long time.|She ruminated on what he had said.
+scholarly|adj|Serious and academic; related to study and knowledge.|He wrote a scholarly article on Shakespeare.
+secular|adj|Not connected with religion.|France is a secular state.
+shimmer|v|To shine with a soft, trembling light.|The lake shimmered in the moonlight.
+smattering|n|A small amount, especially a little knowledge of a language.|He has a smattering of Spanish.
+solitude|n|The state of being alone, especially when you enjoy it.|I enjoy the solitude of the mountains.
+spurious|adj|False, although it seems to be true.|He made spurious claims about his qualifications.
+squander|v|To waste money, time or opportunities.|He squandered his inheritance on cars.
+squint|v|To look at something with your eyes partly closed.|She squinted in the bright sunlight.
+stipulate|v|To say exactly what must be done, as part of an agreement.|The contract stipulates a one-month notice period.
+stringent|adj|Very strict.|There are stringent rules about food hygiene.
+succumb|v|To stop resisting something, like temptation or illness.|I succumbed to temptation and ate the cake.
+superfluous|adj|More than is needed; unnecessary.|Delete all superfluous words.
+surreptitiously|adv|Secretly, so that others do not notice.|He surreptitiously checked his phone.
+tacit|adj|Understood without being said directly.|They had a tacit agreement not to talk about it.
+taciturn|adj|Saying very little; not talkative.|Her father was a taciturn man.
+tenacious|adj|Holding on firmly; very determined.|She's a tenacious journalist.
+topple|v|To fall over; or to make a leader lose power.|The vase toppled and smashed.
+treacherous|adj|Very dangerous; or likely to betray people.|The roads are treacherous in winter.
+trifle|n|Something of little value or importance; also an English dessert.|Don't argue over trifles.
+uncanny|adj|Strange and difficult to explain.|She bears an uncanny resemblance to my sister.
+unequivocal|adj|Totally clear, with no doubt.|The answer was an unequivocal "no".
+vandalize|v|To damage property on purpose.|Someone vandalized the bus stop.
+venomous|adj|Able to poison with a bite or sting; or full of hate.|Some spiders are venomous.
+verbatim|adv|Using exactly the same words.|He repeated the speech verbatim.
+vicinity|n|The area around a particular place.|There are no shops in the vicinity.
+vindicate|v|To prove that someone was right or innocent.|The new evidence vindicated him.
+vortex|n|A mass of spinning water or air that pulls things towards its centre.|The boat was caught in a vortex.
+wallow|v|To lie in mud or water; or to enjoy feeling sad for too long.|Stop wallowing in self-pity.
+wane|v|To become gradually weaker or less.|Interest in the story began to wane.
+wistful|adj|Slightly sad because you want something you cannot have, often from the past.|She gave a wistful smile.
+tacitly|adv|Without saying it openly, but understood by everyone.|They tacitly agreed never to mention it.
+meticulously|adv|With great care and attention to every small detail.|She meticulously checked every figure.
+inexorably|adv|In a way that cannot be stopped.|Prices rose inexorably all year.
