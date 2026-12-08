@@ -10,36 +10,38 @@ import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 import fr.albin.flipword.R
 
-// Nunito (rounded, friendly display) + DM Sans (clean body), both variable fonts in res/font.
+// Cinzel: letterforms from carved inscriptions — titles, temple names, the revealed word.
+// Alegreya Sans: a humanist "expedition journal" sans — clues, examples, everything you read.
 @OptIn(androidx.compose.ui.text.ExperimentalTextApi::class)
-private fun nunito(w: Int) = Font(R.font.nunito, FontWeight(w), variationSettings = FontVariation.Settings(FontVariation.weight(w)))
+private fun cinzel(w: Int) = Font(R.font.cinzel, FontWeight(w), variationSettings = FontVariation.Settings(FontVariation.weight(w)))
 
-@OptIn(androidx.compose.ui.text.ExperimentalTextApi::class)
-private fun dmSans(w: Int) = Font(R.font.dm_sans, FontWeight(w), variationSettings = FontVariation.Settings(FontVariation.weight(w)))
+val Cinzel = FontFamily(cinzel(500), cinzel(600), cinzel(700), cinzel(800), cinzel(900))
+val Journal = FontFamily(
+    Font(R.font.alegreya_sans_regular, FontWeight.Normal),
+    Font(R.font.alegreya_sans_medium, FontWeight.Medium),
+    Font(R.font.alegreya_sans_bold, FontWeight.Bold),
+)
 
-val Nunito = FontFamily(nunito(500), nunito(600), nunito(700), nunito(800), nunito(900))
-val DmSans = FontFamily(dmSans(400), dmSans(500), dmSans(600), dmSans(700))
+private fun carved(size: Int, line: Int, w: Int = 700, track: Double = 0.02) =
+    TextStyle(fontFamily = Cinzel, fontWeight = FontWeight(w), fontSize = size.sp, lineHeight = line.sp, letterSpacing = track.em)
 
-private fun display(size: Int, line: Int, w: Int = 900, track: Double = -0.02) =
-    TextStyle(fontFamily = Nunito, fontWeight = FontWeight(w), fontSize = size.sp, lineHeight = line.sp, letterSpacing = track.em)
-
-private fun body(size: Int, line: Int, w: Int = 400, track: Double = 0.0) =
-    TextStyle(fontFamily = DmSans, fontWeight = FontWeight(w), fontSize = size.sp, lineHeight = line.sp, letterSpacing = track.em)
+private fun journal(size: Int, line: Int, w: FontWeight = FontWeight.Normal, track: Double = 0.0) =
+    TextStyle(fontFamily = Journal, fontWeight = w, fontSize = size.sp, lineHeight = line.sp, letterSpacing = track.em)
 
 val FlipTypography = Typography(
-    displayLarge = display(72, 76),
-    displayMedium = display(52, 58),
-    displaySmall = display(42, 48),
-    headlineLarge = display(32, 38, 800),
-    headlineMedium = display(28, 34, 800),
-    headlineSmall = display(24, 31, 700, -0.01),
-    titleLarge = display(22, 28, 800, -0.01),
-    titleMedium = display(18, 24, 800, 0.0),
-    titleSmall = display(15, 20, 800, 0.0),
-    bodyLarge = body(17, 26),
-    bodyMedium = body(15, 22),
-    bodySmall = body(13, 18),
-    labelLarge = body(15, 20, 600, 0.01),
-    labelMedium = body(13, 16, 600, 0.02),
-    labelSmall = body(11, 14, 700, 0.06),
+    displayLarge = carved(68, 74, 800, 0.0),
+    displayMedium = carved(46, 54, 800, 0.01),
+    displaySmall = carved(38, 46, 700, 0.01),
+    headlineLarge = carved(30, 38, 700),
+    headlineMedium = carved(26, 34, 700),
+    headlineSmall = journal(24, 31, FontWeight.Medium),     // clues: read, not carved
+    titleLarge = carved(20, 26, 700, 0.03),
+    titleMedium = carved(16, 22, 700, 0.04),
+    titleSmall = carved(14, 18, 700, 0.05),
+    bodyLarge = journal(18, 26),
+    bodyMedium = journal(16, 22),
+    bodySmall = journal(14, 19),
+    labelLarge = journal(16, 20, FontWeight.Bold, 0.02),
+    labelMedium = journal(14, 18, FontWeight.Bold, 0.03),
+    labelSmall = journal(12, 15, FontWeight.Bold, 0.1),
 )

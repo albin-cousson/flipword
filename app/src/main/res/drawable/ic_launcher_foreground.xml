@@ -1,22 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Two word cards: a lavender one behind, a white one flipping in front, and a green "known" tick.
-     Everything stays inside the 66 dp safe circle (centre 54,54). -->
+<!-- A gold stepped Maya pyramid; its temple door is a glowing word card. Inside the 66 dp safe zone. -->
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-    <group android:pivotX="54" android:pivotY="54" android:rotation="12" android:translateX="7" android:translateY="-2">
-        <path android:fillColor="#FFA5B4FC"
-            android:pathData="M44,31h22a6,6 0 0 1 6,6v32a6,6 0 0 1 -6,6h-22a6,6 0 0 1 -6,-6v-32a6,6 0 0 1 6,-6z" />
+    <!-- scaled into the 66 dp safe circle so round masks never clip the base -->
+    <group android:pivotX="54" android:pivotY="59" android:scaleX="0.8" android:scaleY="0.8" android:translateY="-4">
+    <!-- four tiers -->
+    <path android:fillColor="#FF9C7420" android:pathData="M25,76h58v7h-58z" />
+    <path android:fillColor="#FFB88A28" android:pathData="M30,68h48v8h-48z" />
+    <path android:fillColor="#FFCFA033" android:pathData="M35,60h38v8h-38z" />
+    <path android:fillColor="#FFE5B84B" android:pathData="M40,52h28v8h-28z" />
+    <!-- tier shadows -->
+    <path android:fillColor="#40000000" android:pathData="M25,82h58v1h-58zM30,75h48v1h-48zM35,67h38v1h-38zM40,59h28v1h-28z" />
+    <!-- central stairway -->
+    <path android:fillColor="#FF6E5418" android:pathData="M50,52h8v31h-8z" />
+    <path android:fillColor="#FF8A6A20" android:pathData="M50,56h8v1h-8zM50,61h8v1h-8zM50,66h8v1h-8zM50,71h8v1h-8zM50,76h8v1h-8z" />
+    <!-- shrine -->
+    <path android:fillColor="#FFE5B84B" android:pathData="M42,38h24v14h-24z" />
+    <path android:fillColor="#FFF6D57A" android:pathData="M40,35h28v4h-28z" />
+    <!-- the glowing card door -->
+    <path android:fillColor="#FFFFF3C4" android:pathData="M49.5,41h9v11h-9z" />
+    <path android:fillColor="#FF3ED598" android:pathData="M51.5,44h5v1.2h-5zM51.5,46.6h3.5v1.2h-3.5z" />
+    <!-- glyph studs on the shrine roof -->
+    <path android:fillColor="#FF9C7420" android:pathData="M43,36h2v2h-2zM63,36h2v2h-2z" />
     </group>
-    <group android:pivotX="54" android:pivotY="54" android:rotation="-8" android:translateX="-5" android:translateY="1">
-        <path android:fillColor="#33000000"
-            android:pathData="M42,34h24a6,6 0 0 1 6,6v32a6,6 0 0 1 -6,6h-24a6,6 0 0 1 -6,-6v-32a6,6 0 0 1 6,-6z" />
-        <path android:fillColor="#FFFFFFFF"
-            android:pathData="M42,32h24a6,6 0 0 1 6,6v32a6,6 0 0 1 -6,6h-24a6,6 0 0 1 -6,-6v-32a6,6 0 0 1 6,-6z" />
-        <path android:fillColor="#FF4F46E5" android:pathData="M42,40h14a2,2 0 0 1 0,4h-14a2,2 0 0 1 0,-4z" />
-        <path android:fillColor="#FFC7D2FE" android:pathData="M42,50h24a2,2 0 0 1 0,4h-24a2,2 0 0 1 0,-4z" />
-        <path android:fillColor="#FFC7D2FE" android:pathData="M42,58h17a2,2 0 0 1 0,4h-17a2,2 0 0 1 0,-4z" />
-    </group>
-    <path android:fillColor="#FF16A34A" android:pathData="M72,72m-11,0a11,11 0 1 1 22,0a11,11 0 1 1 -22,0" />
-    <path android:fillColor="#00000000" android:strokeColor="#FFFFFFFF" android:strokeWidth="3.2"
-        android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M67,72.5l3.4,3.4l6.6,-7" />
 </vector>

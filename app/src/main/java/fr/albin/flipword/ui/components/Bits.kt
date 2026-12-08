@@ -60,32 +60,44 @@ fun PosChip(pos: Pos, modifier: Modifier = Modifier) {
     }
 }
 
+/** The French translation: small, quiet, marked "FR" so it reads as a help, not the answer. */
+@Composable
+fun FrenchLine(french: String, modifier: Modifier = Modifier) {
+    Row(modifier, verticalAlignment = Alignment.CenterVertically) {
+        Text(
+            "FR",
+            style = MaterialTheme.typography.labelSmall,
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+            modifier = Modifier
+                .clip(RoundedCornerShape(5.dp))
+                .background(MaterialTheme.colorScheme.surfaceContainerHigh)
+                .padding(horizontal = 5.dp, vertical = 1.dp),
+        )
+        Spacer(Modifier.width(8.dp))
+        Text(
+            french,
+            style = MaterialTheme.typography.bodyLarge.copy(fontStyle = androidx.compose.ui.text.font.FontStyle.Italic),
+            color = MaterialTheme.colorScheme.onSurfaceVariant,
+        )
+    }
+}
+
 /** Small solid block with the CEFR code. */
 @Composable
 fun LevelTag(level: Level, modifier: Modifier = Modifier, big: Boolean = false) {
     Box(
         modifier
-            .clip(RoundedCornerShape(if (big) 10.dp else 7.dp))
+            .clip(androidx.compose.foundation.shape.CutCornerShape(if (big) 6.dp else 4.dp))
             .background(levelColor(level))
             .padding(horizontal = if (big) 10.dp else 7.dp, vertical = if (big) 4.dp else 2.dp),
     ) {
-        Text(level.name, style = if (big) MaterialTheme.typography.titleSmall else MaterialTheme.typography.labelSmall, color = Color.White)
+        Text(level.name, style = MaterialTheme.typography.titleSmall.copy(fontSize = if (big) MaterialTheme.typography.titleSmall.fontSize else MaterialTheme.typography.labelSmall.fontSize), color = MaterialTheme.colorScheme.onBackground)
     }
 }
 
-/** Three dots: one per "I know" on a different day; all three filled = learned. */
+/** Mastery as three cut gems: one per "I know" on a different day; all three = treasure. */
 @Composable
-fun MasteryDots(streak: Int, modifier: Modifier = Modifier, dot: Dp = 8.dp) {
-    val filled = streak.coerceIn(0, Scheduler.LEARNED_AT)
-    val on = Flip.colors.know
-    val off = MaterialTheme.colorScheme.outlineVariant
-    Row(
-        modifier.semantics { contentDescription = if (filled >= Scheduler.LEARNED_AT) "Learned" else "$filled of 3 checks" },
-        horizontalArrangement = Arrangement.spacedBy(4.dp),
-    ) {
-        repeat(Scheduler.LEARNED_AT) { i -> Box(Modifier.size(dot).clip(CircleShape).background(if (i < filled) on else off)) }
-    }
-}
+fun MasteryDots(streak: Int, modifier: Modifier = Modifier, dot: Dp = 11.dp) = GemRow(streak, modifier, gem = dot + 3.dp)
 
 /** Circular progress with rounded ends. */
 @Composable
