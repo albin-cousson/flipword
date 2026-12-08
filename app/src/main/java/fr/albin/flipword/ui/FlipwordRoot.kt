@@ -11,6 +11,12 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Explore
+import androidx.compose.material.icons.rounded.Diamond
+import androidx.compose.material.icons.outlined.Explore
+import androidx.compose.material.icons.outlined.Diamond
+import androidx.compose.material.icons.automirrored.rounded.MenuBook
+import androidx.compose.material.icons.automirrored.outlined.MenuBook
 import androidx.compose.material.icons.rounded.Inventory2
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.Style
@@ -96,7 +102,7 @@ private fun Screens(vm: AppViewModel, s: AppState, deck: Deck) {
             Layer.TEST -> test?.let { t ->
                 var confirmLeave by remember { mutableStateOf(false) }
                 BackHandler { confirmLeave = true }
-                TestScreen(t, onYesNo = vm::answerYesNo, onChoice = vm::answerChoice, confirmLeave = confirmLeave,
+                TestScreen(t, onYesNo = vm::answerYesNo, onChoice = vm::answerChoice, onGap = vm::answerGap, confirmLeave = confirmLeave,
                     onAskLeave = { confirmLeave = true }, onLeave = { confirmLeave = false; vm.cancelTest() }, onStay = { confirmLeave = false })
             }
             Layer.RESULT -> result?.let { r ->
@@ -105,11 +111,11 @@ private fun Screens(vm: AppViewModel, s: AppState, deck: Deck) {
             }
             Layer.SESSION -> session?.let { ses ->
                 BackHandler { vm.closeSession() }
-                SessionScreen(ses, s, onAnswer = vm::answer, onNext = vm::next, onCorrect = vm::correct, onSpeak = vm::speak, onClose = vm::closeSession)
+                SessionScreen(ses, s, onAnswer = vm::answer, onPeek = vm::peek, onSpeak = vm::speak, onClose = vm::closeSession)
             }
             Layer.SUMMARY -> session?.let { ses ->
                 BackHandler { vm.closeSession() }
-                SummaryScreen(ses, s, deck, today, onMore = { vm.closeSession(); vm.startSession(extra = true) }, onDone = vm::closeSession,
+                SummaryScreen(ses, s, deck, today, onMore = { vm.closeSession(); vm.startSession() }, onDone = vm::closeSession,
                     onTest = { vm.closeSession(); vm.startLevelUp() })
             }
             Layer.MAIN -> MainTabs(vm, s, deck, today)
@@ -128,18 +134,19 @@ private fun MainTabs(vm: AppViewModel, s: AppState, deck: Deck, today: Long) {
     Scaffold(
         snackbarHost = { SnackbarHost(snackbar) },
         bottomBar = {
-            NavigationBar(containerColor = MaterialTheme.colorScheme.surfaceContainer) {
-                TabItem(tab == Tab.LEARN, "Learn", Icons.Rounded.Style, Icons.Outlined.Style) { vm.selectTab(Tab.LEARN) }
-                TabItem(tab == Tab.WORDS, "Words", Icons.Rounded.Inventory2, Icons.Outlined.Inventory2) { vm.selectTab(Tab.WORDS) }
-                TabItem(tab == Tab.ME, "Me", Icons.Rounded.Person, Icons.Outlined.Person) { vm.selectTab(Tab.ME) }
+            NavigationBar(containerColor = fr.albin.flipword.ui.theme.Flip.colors.stoneDark) {
+                TabItem(tab == Tab.LEARN, "Expedition", Icons.Rounded.Explore, Icons.Outlined.Explore) { vm.selectTab(Tab.LEARN) }
+                TabItem(tab == Tab.WORDS, "Finds", Icons.Rounded.Diamond, Icons.Outlined.Diamond) { vm.selectTab(Tab.WORDS) }
+                TabItem(tab == Tab.ME, "Journal", Icons.AutoMirrored.Rounded.MenuBook, Icons.AutoMirrored.Outlined.MenuBook) { vm.selectTab(Tab.ME) }
             }
         },
     ) { pad ->
         Box(Modifier.padding(pad)) {
             when (tab) {
-                Tab.LEARN -> HomeScreen(s, deck, today, onStart = { vm.startSession() }, onMore = { vm.startSession(extra = true) },
+                Tab.LEARN -> HomeScreen(s, deck, today, onStart = { vm.startSession() },
                     onTest = vm::startLevelUp, onOpenBox = vm::openBox)
-                Tab.WORDS -> WordsScreen(s, deck, today, known = wordsKnown, onKnownChange = vm::setWordsKnown, onSpeak = vm::speak, onSendBack = vm::sendBack)
+                Tab.WORDS -> WordsScreen(s, deck, today, known = wordsKnown, onKnownChange = vm::setWordsKnown, onSpeak = vm::speak, onSendBack = vm::sendBack,
+                    onAdd = vm::addWord, onRemove = vm::removeWord)
                 Tab.ME -> MeScreen(s, deck, today, vm)
             }
         }

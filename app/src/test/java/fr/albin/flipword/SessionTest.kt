@@ -25,15 +25,58 @@ class SessionTest {
         val q = SessionBuilder.build(d, emptyMap(), Level.B1, day, size = 20, maxNew = 12)
         assertEquals(12, q.size)
         assertTrue(q.all { it.level == Level.B1 })
-        assertEquals(12, SessionBuilder.newCap(20))
     }
 
-    @Test fun `due reviews come first and fill the session`() {
+    @Test fun `after the goal, extra rounds have the same size`() {
+        assertEquals(20, SessionBuilder.roundLeft(0, 20))
+        assertEquals(12, SessionBuilder.roundLeft(8, 20))
+        assertEquals(0, SessionBuilder.roundLeft(20, 20))
+        assertEquals(15, SessionBuilder.roundLeft(25, 20))
+        assertEquals(0, SessionBuilder.roundLeft(40, 20))
+    }
+
+    @Test fun `a day is exactly the goal, all different words, reviews first`() {
         val d = deck()
-        val due = d.byLevel[Level.A2]!!.take(25).associate { it.id to WordProgress(it.id, 1, true, day, day - 1, day - 5, 2, 0) }
+        val due = d.byLevel[Level.A2]!!.take(5).associate { it.id to WordProgress(it.id, 1, true, day, day - 1, day - 5, 2, 0) }
+        val q = SessionBuilder.build(d, due, Level.B1, day, size = 20)
+        assertEquals(20, q.size)
+        assertEquals(20, q.map { it.id }.toSet().size)
+        assertEquals(5, q.count { it.level == Level.A2 })
+        assertEquals(5 to 15, SessionBuilder.plan(d, due, Level.B1, day, 20))
+        assertEquals(0 to 0, SessionBuilder.plan(d, due, Level.B1, day, 0))
+    }
+
+    @Test fun `a big treasure backlog still leaves room for new words`() {
+        val d = deck()
+        val due = d.byLevel[Level.A2]!!.take(25).associate { it.id to WordProgress(it.id, 3, true, day, day - 7, day - 20, 3, 0) }
         val q = SessionBuilder.build(d, due, Level.B1, day, size = 20, maxNew = 12)
         assertEquals(20, q.size)
-        assertTrue(q.all { it.level == Level.A2 })
+        assertEquals(8, q.count { it.level == Level.B1 })
+        assertEquals(12, q.count { it.level == Level.A2 })
+        assertEquals(12 to 8, SessionBuilder.plan(d, due, Level.B1, day, 20))
+    }
+
+    @Test fun `a session mixes map, treasure and new words`() {
+        val d = deck()
+        val map = d.byLevel[Level.A1]!!.take(5).associate { it.id to WordProgress(it.id, 0, false, day, day - 1, day - 3, 2, 1) }
+        val treasure = d.byLevel[Level.A2]!!.take(25).associate { it.id to WordProgress(it.id, 3, true, day, day - 7, day - 20, 3, 0) }
+        val q = SessionBuilder.build(d, map + treasure, Level.B1, day, size = 20)
+        assertEquals(20, q.size)
+        assertEquals(5, q.count { it.level == Level.A1 })
+        assertEquals(7, q.count { it.level == Level.A2 })
+        assertEquals(8, q.count { it.level == Level.B1 })
+    }
+
+    @Test fun `the mix slows new words when the map is full and fills empty pools`() {
+        // Small map: 40 % new words. Half a session on the map: 30 %. A whole session: 20 %.
+        assertEquals(SessionBuilder.Mix(map = 5, treasure = 7, fresh = 8), SessionBuilder.mix(5, 50, 50, 20))
+        assertEquals(SessionBuilder.Mix(map = 8, treasure = 6, fresh = 6), SessionBuilder.mix(10, 50, 50, 20))
+        assertEquals(SessionBuilder.Mix(map = 10, treasure = 6, fresh = 4), SessionBuilder.mix(50, 50, 50, 20))
+        // Empty pools leave their places to the others.
+        assertEquals(SessionBuilder.Mix(map = 20, treasure = 0, fresh = 0), SessionBuilder.mix(30, 0, 0, 20))
+        assertEquals(SessionBuilder.Mix(map = 0, treasure = 0, fresh = 20), SessionBuilder.mix(0, 0, 50, 20))
+        assertEquals(SessionBuilder.Mix(map = 2, treasure = 3, fresh = 5), SessionBuilder.mix(2, 3, 50, 10))
+        assertEquals(SessionBuilder.Mix(map = 0, treasure = 0, fresh = 0), SessionBuilder.mix(5, 5, 5, 0))
     }
 
     @Test fun `words answered today are not shown again as reviews`() {

@@ -8,6 +8,7 @@ import fr.albin.flipword.data.BlockScore
 import fr.albin.flipword.data.Card
 import fr.albin.flipword.data.Deck
 import fr.albin.flipword.data.Level
+import fr.albin.flipword.data.Pos
 import fr.albin.flipword.data.LevelTests
 import fr.albin.flipword.data.Scheduler
 import fr.albin.flipword.data.SessionBuilder
@@ -16,7 +17,6 @@ import fr.albin.flipword.data.TestAnswer
 import fr.albin.flipword.data.TestItem
 import fr.albin.flipword.data.TestKind
 import fr.albin.flipword.data.ThemeMode
-import fr.albin.flipword.data.WordProgress
 import fr.albin.flipword.reminder.Reminders
 import fr.albin.flipword.speech.Speaker
 import kotlinx.coroutines.Dispatchers
@@ -26,6 +26,9 @@ import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.combine
+import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.map
 import kotlinx.coroutines.flow.stateIn
 import kotlinx.coroutines.flow.update
 import kotlinx.coroutines.launch
@@ -35,17 +38,16 @@ import kotlin.random.Random
 
 enum class Tab { LEARN, WORDS, ME }
 
-/** A study session in progress. Answers are saved the moment they are given. */
+/**
+ * A study session in progress. Answers are saved the moment they are given. Each word shows up
+ * once: a "not yet" comes back on a later day, not later in the same session.
+ */
 data class SessionUi(
     val queue: List<Card>,
     val index: Int = 0,
     val revealed: Boolean = false,
-    val lastKnown: Boolean? = null,
-    val before: WordProgress? = null,
-    val corrected: Boolean = false,
     val finalAnswers: Map<String, Boolean> = emptyMap(),
     val learnedNow: List<Card> = emptyList(),
-    val requeued: Set<String> = emptySet(),
     val finished: Boolean = false,
 ) {
     val card: Card? get() = queue.getOrNull(index)
@@ -74,10 +76,13 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     private val store = Store(app)
     val speaker by lazy { Speaker(app) }
 
-    private val _deck = MutableStateFlow<Deck?>(null)
-    val deck: StateFlow<Deck?> = _deck.asStateFlow()
+    private val baseDeck = MutableStateFlow<Deck?>(null)
 
     val state: StateFlow<AppState?> = store.state.stateIn(viewModelScope, SharingStarted.Eagerly, null)
+
+    /** The built-in deck plus the words added by hand. */
+    val deck: StateFlow<Deck?> = combine(baseDeck, state.map { it?.mine }.distinctUntilChanged()) { d, mine -> d?.withMine(mine.orEmpty()) }
+        .stateIn(viewModelScope, SharingStarted.Eagerly, null)
 
     private val _today = MutableStateFlow(LocalDate.now().toEpochDay())
     val today: StateFlow<Long> = _today.asStateFlow()
@@ -105,7 +110,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     private var rnd = Random(System.nanoTime())
 
     init {
-        viewModelScope.launch { _deck.value = withContext(Dispatchers.IO) { Deck.load(app) } }
+        viewModelScope.launch { baseDeck.value = withContext(Dispatchers.IO) { Deck.load(app) } }
     }
 
     fun refreshDay() { _today.value = LocalDate.now().toEpochDay() }
@@ -121,18 +126,18 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     // ---- Study session -------------------------------------------------------------------------
 
-    /** [extra] = "keep going": 10 more cards after the goal, new words allowed past the daily cap. */
-    fun startSession(extra: Boolean = false) {
-        val deck = _deck.value ?: return
+    /**
+     * Today's cards: the daily goal, all different words. A session stopped halfway goes on later
+     * with the cards that are left. Once the goal is done, each call starts a new round of the same
+     * size, with words not seen today.
+     */
+    fun startSession() {
+        val deck = this.deck.value ?: return
         val s = state.value ?: return
         refreshDay()
         val today = _today.value
-        val remaining = s.goal - s.answeredOn(today)
-        val keepGoing = extra || remaining <= 0
-        val size = if (keepGoing) 10 else remaining
-        val maxNew = if (keepGoing) size else (SessionBuilder.newCap(s.goal) - SessionBuilder.newIntroducedOn(s.progress, today)).coerceAtLeast(0)
-        var queue = SessionBuilder.build(deck, s.progress, s.level, today, size, maxNew, seed = System.nanoTime())
-        if (queue.isEmpty() && !keepGoing) queue = SessionBuilder.build(deck, s.progress, s.level, today, size, size, seed = System.nanoTime())
+        val remaining = SessionBuilder.roundLeft(s.answeredOn(today), s.goal).takeIf { it > 0 } ?: s.goal
+        val queue = SessionBuilder.build(deck, s.progress, s.level, today, remaining, seed = System.nanoTime())
         if (queue.isEmpty()) {
             _messages.tryEmit("You've seen every word of ${s.level.name}. Take the level test to unlock new ones!")
             return
@@ -140,59 +145,34 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         _session.value = SessionUi(queue)
     }
 
+    /** Swipe or button: the answer is saved and the next card comes up at once (Tinder-style). */
     fun answer(known: Boolean) {
         val ses = _session.value ?: return
         val card = ses.card ?: return
-        if (ses.revealed) return
         val s = state.value ?: return
         val today = _today.value
         val before = s.progress[card.id]
         val after = Scheduler.answer(before, card.id, known, today)
         viewModelScope.launch { store.saveAnswer(after, today) }
         val newlyLearned = after.learned && before?.learned != true
+        val i = ses.index + 1
         _session.value = ses.copy(
-            revealed = true,
-            lastKnown = known,
-            before = before,
-            corrected = false,
+            index = i,
+            revealed = false,
+            finished = i >= ses.queue.size,
             finalAnswers = ses.finalAnswers + (card.id to known),
             learnedNow = if (newlyLearned) ses.learnedNow + card else ses.learnedNow,
-        ).let { if (!known) requeue(it, card) else it }
-        if (s.autoSpeak) speaker.speak(card.word)
+        )
+        if (s.autoSpeak && !ses.revealed) speaker.speak(card.word)
     }
 
-    /** "Oops, I was wrong" after an "I know": the answer becomes "I don't know". */
-    fun correct() {
+    /** A tap on the card: flip it to see the word before answering. */
+    fun peek() {
         val ses = _session.value ?: return
         val card = ses.card ?: return
-        if (!ses.revealed || ses.lastKnown != true || ses.corrected) return
-        val today = _today.value
-        val fixed = Scheduler.correct(ses.before, card.id, today)
-        viewModelScope.launch { store.saveAnswer(fixed, today, countsAsAnswer = false) }
-        _session.value = requeue(
-            ses.copy(
-                lastKnown = false,
-                corrected = true,
-                finalAnswers = ses.finalAnswers + (card.id to false),
-                learnedNow = ses.learnedNow.filterNot { it.id == card.id },
-            ),
-            card,
-        )
-    }
-
-    /** A word you did not know comes back once, a few cards later, in the same session. */
-    private fun requeue(ses: SessionUi, card: Card): SessionUi {
-        if (card.id in ses.requeued) return ses
-        val at = (ses.index + 4).coerceAtMost(ses.queue.size)
-        val q = ses.queue.toMutableList().apply { add(at, card) }
-        return ses.copy(queue = q, requeued = ses.requeued + card.id)
-    }
-
-    fun next() {
-        val ses = _session.value ?: return
-        if (!ses.revealed) return
-        val i = ses.index + 1
-        _session.value = if (i >= ses.queue.size) ses.copy(finished = true) else ses.copy(index = i, revealed = false, lastKnown = null, before = null, corrected = false)
+        if (ses.revealed) return
+        _session.value = ses.copy(revealed = true)
+        if (state.value?.autoSpeak == true) speaker.speak(card.word)
     }
 
     fun closeSession() { _session.value = null }
@@ -202,16 +182,17 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     // ---- Tests ---------------------------------------------------------------------------------
 
     fun startPlacement() {
-        val deck = _deck.value ?: return
+        val deck = this.deck.value ?: return
         rnd = Random(System.nanoTime())
         usedPseudo = mutableSetOf()
-        val block = LevelTests.placementBlock(deck, Level.A1, rnd, usedPseudo)
+        val start = LevelTests.PLACEMENT_START
+        val block = LevelTests.placementBlock(deck, start, rnd, usedPseudo)
         _testResult.value = null
-        _test.value = TestUi(TestKind.PLACEMENT, from = state.value?.level ?: Level.A1, level = Level.A1, items = block.items)
+        _test.value = TestUi(TestKind.PLACEMENT, from = state.value?.level ?: Level.A1, level = start, items = block.items)
     }
 
     fun startLevelUp() {
-        val deck = _deck.value ?: return
+        val deck = this.deck.value ?: return
         val level = state.value?.level ?: return
         rnd = Random(System.nanoTime())
         val block = LevelTests.levelUpBlock(deck, level, rnd)
@@ -231,6 +212,12 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         advance(t, TestAnswer.Choice(item, word))
     }
 
+    fun answerGap(word: String) {
+        val t = _test.value ?: return
+        val item = t.item as? TestItem.Gap ?: return
+        advance(t, TestAnswer.Gap(item, word))
+    }
+
     private fun advance(t: TestUi, a: TestAnswer) {
         val answers = t.answers + a
         val index = t.index + 1
@@ -241,12 +228,15 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         val score = LevelTests.score(t.level, answers)
         val scores = t.scores + score
         val passed = LevelTests.passes(t.kind, score)
-        val deck = _deck.value ?: return
+        val deck = this.deck.value ?: return
         val nextLevel = t.level.next
-        if (t.kind == TestKind.PLACEMENT && passed && nextLevel != null) {
-            val block = LevelTests.placementBlock(deck, nextLevel, rnd, usedPseudo)
-            _test.value = t.copy(level = nextLevel, items = t.items + block.items, index = index, answers = answers, scores = scores, blockStart = index)
-            return
+        if (t.kind == TestKind.PLACEMENT) {
+            val following = LevelTests.nextPlacementLevel(scores)
+            if (following != null) {
+                val block = LevelTests.placementBlock(deck, following, rnd, usedPseudo)
+                _test.value = t.copy(level = following, items = t.items + block.items, index = index, answers = answers, scores = scores, blockStart = index)
+                return
+            }
         }
         val result = when (t.kind) {
             TestKind.PLACEMENT -> LevelTests.placement(scores)
@@ -256,7 +246,7 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         if (t.kind == TestKind.LEVEL_UP) {
             viewModelScope.launch { if (passed) { if (nextLevel != null) store.setLevel(nextLevel, today) } else store.markTestFailed(today) }
         }
-        _testResult.value = TestResult(t.kind, t.from, result, passed, scores)
+        _testResult.value = TestResult(t.kind, t.from, result, passed, scores.sortedBy { it.level })
         _test.value = null
     }
 
@@ -279,7 +269,41 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         _messages.tryEmit("\"${card.word}\" is back in your To learn box.")
     }
 
-    fun setGoal(goal: Int) = viewModelScope.launch { store.setGoal(goal) }
+    /**
+     * Adds a word by hand from Finds, into the Map ([known] = false) or the Treasure. A word that
+     * is already in the deck but not seen yet goes in the box as it is. Returns the problem to show
+     * in the dialog, or null once the word is saved.
+     */
+    fun addWord(word: String, pos: Pos, clue: String, example: String, french: String, known: Boolean): String? {
+        val deck = this.deck.value ?: return "The deck is still loading. Try again in a second."
+        val s = state.value ?: return "The deck is still loading. Try again in a second."
+        val w = word.trim()
+        val today = _today.value
+        val existing = deck.find(w)
+        val saved: String
+        if (existing != null) {
+            if (existing.id in s.progress) return "\"${existing.word}\" is already in your finds."
+            viewModelScope.launch { store.addWord(null, Scheduler.added(existing.id, known, today)) }
+            saved = existing.word
+        } else {
+            val card = Card(
+                id = Card.MINE_PREFIX + w.lowercase(), word = w, pos = pos, level = s.level,
+                clue = clue.trim(), example = example.trim(), french = french.trim(),
+            )
+            viewModelScope.launch { store.addWord(card, Scheduler.added(card.id, known, today)) }
+            saved = w
+        }
+        _wordsKnown.value = known
+        _messages.tryEmit(if (known) "\"$saved\" is in your treasure." else "\"$saved\" is on your map. It comes in your next session.")
+        return null
+    }
+
+    fun removeWord(card: Card) {
+        viewModelScope.launch { store.removeWord(card.id) }
+        _messages.tryEmit("\"${card.word}\" is removed.")
+    }
+
+    fun setGoal(goal: Int) = viewModelScope.launch { store.setGoal(goal.coerceIn(5, 50)) }
     fun setAutoSpeak(on: Boolean) = viewModelScope.launch { store.setAutoSpeak(on) }
     fun setTheme(mode: ThemeMode) = viewModelScope.launch { store.setTheme(mode) }
 
@@ -289,7 +313,8 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun resetProgress() {
-        viewModelScope.launch { store.resetProgress() }
+        refreshDay()
+        viewModelScope.launch { store.resetProgress(_today.value) }
         _session.value = null
         _tab.value = Tab.LEARN
     }

@@ -1,11 +1,7 @@
 package fr.albin.flipword.ui.screens
 
-import androidx.compose.animation.AnimatedContent
 import androidx.compose.animation.core.animateFloatAsState
 import androidx.compose.animation.core.tween
-import androidx.compose.animation.fadeIn
-import androidx.compose.animation.fadeOut
-import androidx.compose.animation.togetherWith
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
@@ -22,8 +18,6 @@ import androidx.compose.foundation.layout.statusBarsPadding
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.automirrored.rounded.ArrowForward
-import androidx.compose.material.icons.automirrored.rounded.Undo
 import androidx.compose.material.icons.rounded.Check
 import androidx.compose.material.icons.rounded.Close
 import androidx.compose.material3.Button
@@ -34,7 +28,6 @@ import androidx.compose.material3.LinearProgressIndicator
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Text
-import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
@@ -56,18 +49,18 @@ fun SessionScreen(
     ses: SessionUi,
     s: AppState,
     onAnswer: (Boolean) -> Unit,
-    onNext: () -> Unit,
-    onCorrect: () -> Unit,
     onSpeak: (String) -> Unit,
     onClose: () -> Unit,
+    onPeek: () -> Unit = {},
 ) {
     val card = ses.card ?: return
-    var nudge by remember { mutableIntStateOf(0) }
-    var nudgeKey by remember { mutableIntStateOf(0) }
-    val done = ses.index + if (ses.revealed) 1 else 0
-    val progress by animateFloatAsState(done.toFloat() / ses.queue.size, tween(400), label = "progress")
+    // An answer button throws the current card; a new card starts at rest.
+    var fling by remember(ses.index) { mutableIntStateOf(0) }
+    val progress by animateFloatAsState(ses.index.toFloat() / ses.queue.size, tween(400), label = "progress")
     val streak = s.progress[card.id]?.streak ?: 0
 
+    Box(Modifier.fillMaxSize()) {
+    fr.albin.flipword.ui.components.JungleLeaves(Modifier.fillMaxSize())
     Column(Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding().padding(horizontal = 20.dp)) {
         Row(Modifier.fillMaxWidth().padding(top = 4.dp), verticalAlignment = Alignment.CenterVertically) {
             IconButton(onClick = onClose) { Icon(Icons.Rounded.Close, contentDescription = "Stop the session") }
@@ -75,7 +68,7 @@ fun SessionScreen(
                 progress = { progress },
                 modifier = Modifier.weight(1f).height(10.dp),
                 strokeCap = StrokeCap.Round,
-                trackColor = MaterialTheme.colorScheme.surfaceContainerHighest,
+                trackColor = Color.White.copy(alpha = 0.1f),
                 gapSize = 0.dp,
                 drawStopIndicator = {},
             )
@@ -88,60 +81,23 @@ fun SessionScreen(
             cardKey = ses.index,
             behind = ses.queue.size - ses.index - 1,
             revealed = ses.revealed,
-            lastKnown = ses.lastKnown,
             streak = streak,
             onAnswer = onAnswer,
-            onNext = onNext,
             onSpeak = onSpeak,
-            nudge = nudge * nudgeKey,
+            fling = fling,
+            onPeek = onPeek,
             modifier = Modifier.weight(1f).fillMaxWidth().padding(bottom = 20.dp),
         )
-        Box(Modifier.fillMaxWidth().height(132.dp), contentAlignment = Alignment.Center) {
-            AnimatedContent(
-                targetState = ses.revealed,
-                transitionSpec = { fadeIn(tween(200)) togetherWith fadeOut(tween(120)) },
-                label = "controls",
-            ) { revealed ->
-                if (!revealed) {
-                    Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceEvenly, verticalAlignment = Alignment.CenterVertically) {
-                        AnswerButton("Not yet", Icons.Rounded.Close, Flip.colors.notYet, filled = false) {
-                            nudge = -1; nudgeKey++; onAnswer(false)
-                        }
-                        AnswerButton("I know", Icons.Rounded.Check, Flip.colors.know, filled = true) {
-                            nudge = 1; nudgeKey++; onAnswer(true)
-                        }
-                    }
-                } else {
-                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        Button(
-                            onClick = onNext,
-                            modifier = Modifier.fillMaxWidth().height(58.dp),
-                            shape = CircleShape,
-                        ) {
-                            Text(if (ses.index + 1 >= ses.queue.size) "Finish" else "Next card", style = MaterialTheme.typography.titleMedium)
-                            Spacer(Modifier.width(8.dp))
-                            Icon(Icons.AutoMirrored.Rounded.ArrowForward, null)
-                        }
-                        Box(Modifier.height(52.dp), contentAlignment = Alignment.Center) {
-                            if (ses.lastKnown == true && !ses.corrected) {
-                                TextButton(onClick = onCorrect) {
-                                    Icon(Icons.AutoMirrored.Rounded.Undo, null, modifier = Modifier.size(18.dp))
-                                    Spacer(Modifier.width(6.dp))
-                                    Text("Oops, I was thinking of another word")
-                                }
-                            } else {
-                                Text(
-                                    if (ses.corrected) "No problem — it's in your box now." else "It will come back soon.",
-                                    style = MaterialTheme.typography.bodyMedium,
-                                    color = MaterialTheme.colorScheme.onSurfaceVariant,
-                                )
-                            }
-                        }
-                    }
-                }
-            }
+        Row(
+            Modifier.fillMaxWidth().height(132.dp),
+            horizontalArrangement = Arrangement.SpaceEvenly,
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            AnswerButton("Not yet", Icons.Rounded.Close, Flip.colors.notYet, filled = false) { if (fling == 0) fling = -1 }
+            AnswerButton("I know", Icons.Rounded.Check, Flip.colors.know, filled = true) { if (fling == 0) fling = 1 }
         }
     }
+}
 }
 
 @Composable

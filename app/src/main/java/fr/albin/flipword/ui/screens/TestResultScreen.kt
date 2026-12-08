@@ -43,6 +43,8 @@ import fr.albin.flipword.data.LevelTests
 import fr.albin.flipword.data.TestKind
 import fr.albin.flipword.ui.TestResult
 import fr.albin.flipword.ui.theme.Flip
+import fr.albin.flipword.ui.components.stoneGrain
+import fr.albin.flipword.ui.components.carvedFrame
 import fr.albin.flipword.ui.theme.levelColor
 
 @Composable
@@ -53,14 +55,14 @@ fun TestResultScreen(r: TestResult, onAccept: (Level) -> Unit, onDone: () -> Uni
 
     val (kicker, title, text) = when {
         r.kind == TestKind.PLACEMENT -> Triple(
-            "Your level",
-            shown.title,
-            if (shown == Level.A1) "Let's build strong foundations: your cards start with everyday A1 words."
-            else "You know most words below ${shown.name}. Your cards will start at ${shown.name}.",
+            "Your starting camp",
+            shown.temple,
+            if (shown == Level.A1) "Every great expedition starts at the jungle edge: your cards begin with everyday A1 words."
+            else "You already crossed the land below ${shown.name} (${shown.title}). Your expedition starts here.",
         )
-        r.passed && r.from == Level.C2 -> Triple("Test passed", "C2 mastered", "You know the rarest words in the lists. Keep reviewing to keep them sharp.")
-        r.passed -> Triple("Level up!", "Welcome to ${r.result.name}", "The test proves it: your ${r.from.name} vocabulary is solid. New ${r.result.name} words are waiting.")
-        else -> Triple("Not yet — and that's fine", "Stay at ${r.from.name} a bit longer", "Keep reviewing your words. We'll suggest the test again in 3 days, or take it when you like.")
+        r.passed && r.from == Level.C2 -> Triple("Trial passed", "You rule the Lost City", "You know the rarest words in the lists. Keep reviewing to keep your treasure shining.")
+        r.passed -> Triple("The door opens!", "Welcome to ${r.result.temple}", "The trial proves it: your ${r.from.name} English is solid. New ${r.result.name} words are waiting inside.")
+        else -> Triple("The door stays shut — for now", "Explore ${r.from.temple} a bit longer", "Keep finding your words. The door will offer the trial again in 3 days, or try it whenever you like.")
     }
 
     Column(
@@ -68,25 +70,32 @@ fun TestResultScreen(r: TestResult, onAccept: (Level) -> Unit, onDone: () -> Uni
         horizontalAlignment = Alignment.CenterHorizontally,
     ) {
         Spacer(Modifier.height(48.dp))
-        Text(kicker.uppercase(), style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
+        Text(kicker.uppercase(), style = MaterialTheme.typography.labelSmall, color = Flip.colors.gold)
         Spacer(Modifier.height(16.dp))
         Box(
-            Modifier.size(180.dp).clip(MaterialTheme.shapes.extraLarge).background(levelColor(shown)),
+            Modifier.size(200.dp).clip(MaterialTheme.shapes.extraLarge)
+                .background(androidx.compose.ui.graphics.Brush.verticalGradient(listOf(levelColor(shown), Flip.colors.stoneDark)))
+                .stoneGrain(seed = 9).carvedFrame(Flip.colors.gold, strong = true),
             contentAlignment = Alignment.Center,
         ) {
-            Text(shown.name, style = MaterialTheme.typography.displayLarge.copy(fontSize = MaterialTheme.typography.displayLarge.fontSize * 1.35f), color = Color.White)
+            fr.albin.flipword.ui.components.TemplePyramid(
+                progress = if (r.kind == TestKind.PLACEMENT) 0.1f else if (r.passed) 1f else 0.7f,
+                doorOpen = r.kind != TestKind.PLACEMENT && r.passed,
+                modifier = Modifier.size(150.dp, 110.dp).padding(top = 8.dp).align(Alignment.TopCenter),
+            )
+            Text(shown.name, style = MaterialTheme.typography.displayMedium, color = Flip.colors.gold, modifier = Modifier.align(Alignment.BottomCenter).padding(bottom = 12.dp))
         }
         Spacer(Modifier.height(20.dp))
         Text(title, style = MaterialTheme.typography.headlineLarge, textAlign = TextAlign.Center)
         Spacer(Modifier.height(8.dp))
         Text(text, style = MaterialTheme.typography.bodyLarge, textAlign = TextAlign.Center, color = MaterialTheme.colorScheme.onSurfaceVariant)
         Spacer(Modifier.height(28.dp))
-        Column(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.large).background(MaterialTheme.colorScheme.surfaceContainer).padding(16.dp)) {
+        Column(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.large).background(Flip.colors.stone).stoneGrain().padding(16.dp)) {
             r.scores.forEach { ScoreRow(it, r.kind) }
         }
         if (r.kind == TestKind.PLACEMENT && picking) {
             Spacer(Modifier.height(20.dp))
-            Text("Choose your starting level", style = MaterialTheme.typography.titleMedium)
+            Text("Choose your starting camp", style = MaterialTheme.typography.titleMedium)
             Spacer(Modifier.height(8.dp))
             Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(6.dp)) {
                 Level.entries.forEach { l ->
@@ -98,19 +107,19 @@ fun TestResultScreen(r: TestResult, onAccept: (Level) -> Unit, onDone: () -> Uni
         Spacer(Modifier.height(28.dp))
         when {
             r.kind == TestKind.PLACEMENT -> {
-                Button(onClick = { onAccept(picked) }, modifier = Modifier.fillMaxWidth().height(58.dp), shape = CircleShape) {
-                    Text("Start with ${picked.name}", style = MaterialTheme.typography.titleMedium)
+                Button(onClick = { onAccept(picked) }, modifier = Modifier.fillMaxWidth().height(58.dp), shape = MaterialTheme.shapes.medium) {
+                    Text("Set up camp at ${picked.name}", style = MaterialTheme.typography.titleMedium)
                 }
-                if (!picking) TextButton(onClick = { picking = true }, modifier = Modifier.padding(top = 6.dp)) { Text("Choose another level") }
+                if (!picking) TextButton(onClick = { picking = true }, modifier = Modifier.padding(top = 6.dp)) { Text("Choose another camp") }
             }
             r.passed -> {
-                Button(onClick = onStudy, modifier = Modifier.fillMaxWidth().height(58.dp), shape = CircleShape) {
-                    Text("Learn new words", style = MaterialTheme.typography.titleMedium)
+                Button(onClick = onStudy, modifier = Modifier.fillMaxWidth().height(58.dp), shape = MaterialTheme.shapes.medium) {
+                    Text("Enter the temple", style = MaterialTheme.typography.titleMedium)
                 }
-                TextButton(onClick = onDone, modifier = Modifier.padding(top = 6.dp)) { Text("Back home") }
+                TextButton(onClick = onDone, modifier = Modifier.padding(top = 6.dp)) { Text("Back to camp") }
             }
-            else -> Button(onClick = onDone, modifier = Modifier.fillMaxWidth().height(58.dp), shape = CircleShape) {
-                Text("Back to my cards", style = MaterialTheme.typography.titleMedium)
+            else -> Button(onClick = onDone, modifier = Modifier.fillMaxWidth().height(58.dp), shape = MaterialTheme.shapes.medium) {
+                Text("Back to camp", style = MaterialTheme.typography.titleMedium)
             }
         }
         Spacer(Modifier.height(20.dp))

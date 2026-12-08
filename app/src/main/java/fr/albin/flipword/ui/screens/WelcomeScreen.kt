@@ -39,39 +39,46 @@ import fr.albin.flipword.data.Level
 import fr.albin.flipword.data.Pos
 import fr.albin.flipword.ui.components.PosChip
 import fr.albin.flipword.ui.theme.Flip
+import fr.albin.flipword.ui.components.JungleBackdrop
+import fr.albin.flipword.ui.components.carvedFrame
+import fr.albin.flipword.ui.components.stoneGrain
+import fr.albin.flipword.ui.components.torchGlow
 import fr.albin.flipword.ui.theme.levelColor
 
 @Composable
 fun WelcomeScreen(onStart: () -> Unit) {
+    Box(Modifier.fillMaxSize().torchGlow(Flip.colors.streak, radiusFactor = 0.55f)) {
+    JungleBackdrop(Modifier.fillMaxSize())
     Column(
         Modifier.fillMaxSize().statusBarsPadding().navigationBarsPadding().verticalScroll(rememberScrollState()).padding(horizontal = 24.dp),
     ) {
         Spacer(Modifier.height(36.dp))
         HeroDeck(Modifier.fillMaxWidth().height(250.dp))
         Spacer(Modifier.height(36.dp))
-        Text("Flipword", style = MaterialTheme.typography.displayMedium, color = MaterialTheme.colorScheme.primary)
+        Text("FLIPWORD", style = MaterialTheme.typography.displayMedium, color = Flip.colors.gold)
         Spacer(Modifier.height(8.dp))
-        Text("English words at your level,\none card at a time.", style = MaterialTheme.typography.headlineSmall)
+        Text("An expedition into English words.\nCard by card, temple by temple.", style = MaterialTheme.typography.headlineSmall)
         Spacer(Modifier.height(28.dp))
-        Step(Icons.Rounded.Quiz, "A quick test finds your level", "From A1 to C2, about 3 minutes.")
-        Step(Icons.Rounded.Swipe, "Read the clue, find the word", "Swipe right if you know it, left if not yet.")
-        Step(Icons.Rounded.Repeat, "Words come back until they stick", "Known 3 days in a row = learned for good.")
+        Step(Icons.Rounded.Quiz, "Find your starting camp", "A short trial places you, from A1 to C2.")
+        Step(Icons.Rounded.Swipe, "Decipher the clue", "Swipe right if you know the word, left if not yet.")
+        Step(Icons.Rounded.Repeat, "Collect words as treasure", "Found on 3 different days = golden, yours for good.")
         Spacer(Modifier.weight(1f))
         Spacer(Modifier.height(24.dp))
-        Button(onClick = onStart, modifier = Modifier.fillMaxWidth().height(58.dp), shape = CircleShape) {
-            Text("Find my level", style = MaterialTheme.typography.titleMedium)
+        Button(onClick = onStart, modifier = Modifier.fillMaxWidth().height(58.dp), shape = MaterialTheme.shapes.medium) {
+            Text("Begin the expedition", style = MaterialTheme.typography.titleMedium)
         }
         Spacer(Modifier.height(20.dp))
     }
+}
 }
 
 @Composable
 private fun Step(icon: ImageVector, title: String, text: String) {
     Row(Modifier.fillMaxWidth().padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
         Box(
-            Modifier.size(44.dp).clip(MaterialTheme.shapes.small).background(MaterialTheme.colorScheme.primaryContainer),
+            Modifier.size(44.dp).clip(MaterialTheme.shapes.small).background(Flip.colors.stone).carvedFrame(Flip.colors.gold, cut = 8.dp, inset = 4.dp),
             contentAlignment = Alignment.Center,
-        ) { Icon(icon, null, tint = MaterialTheme.colorScheme.onPrimaryContainer) }
+        ) { Icon(icon, null, tint = Flip.colors.gold) }
         Spacer(Modifier.width(14.dp))
         Column {
             Text(title, style = MaterialTheme.typography.titleMedium)
@@ -80,9 +87,10 @@ private fun Step(icon: ImageVector, title: String, text: String) {
     }
 }
 
-/** Three cards fanned out: the level colours behind, a real card in front. */
+/** Three carved tablets fanned out: two sealed stones behind, a deciphered clue in front. */
 @Composable
 private fun HeroDeck(modifier: Modifier) {
+    val fc = Flip.colors
     Box(modifier, contentAlignment = Alignment.Center) {
         listOf(Level.C1 to 14f, Level.B1 to -9f).forEachIndexed { i, (lvl, angle) ->
             Box(
@@ -92,25 +100,29 @@ private fun HeroDeck(modifier: Modifier) {
                     .rotate(angle)
                     .shadow(8.dp, MaterialTheme.shapes.extraLarge)
                     .clip(MaterialTheme.shapes.extraLarge)
-                    .background(levelColor(lvl)),
+                    .background(androidx.compose.ui.graphics.Brush.verticalGradient(listOf(levelColor(lvl), fc.stoneDark)))
+                    .stoneGrain(seed = i + 2)
+                    .carvedFrame(fc.gold.copy(alpha = 0.6f)),
                 contentAlignment = Alignment.BottomStart,
             ) {
-                Text(lvl.name, style = MaterialTheme.typography.displaySmall, color = Color.White.copy(alpha = 0.9f), modifier = Modifier.padding(18.dp))
+                Text(lvl.name, style = MaterialTheme.typography.displaySmall, color = fc.gold.copy(alpha = 0.85f), modifier = Modifier.padding(20.dp))
             }
         }
         Column(
             Modifier
                 .size(200.dp, 236.dp)
                 .rotate(-2f)
-                .shadow(16.dp, MaterialTheme.shapes.extraLarge, spotColor = MaterialTheme.colorScheme.primary)
+                .shadow(16.dp, MaterialTheme.shapes.extraLarge, spotColor = fc.gold)
                 .clip(MaterialTheme.shapes.extraLarge)
-                .background(Flip.colors.card)
-                .padding(18.dp),
+                .background(androidx.compose.ui.graphics.Brush.verticalGradient(listOf(fc.stoneLight, fc.card, fc.stoneDark)))
+                .stoneGrain(seed = 1)
+                .carvedFrame(fc.gold, strong = true)
+                .padding(20.dp),
             verticalArrangement = Arrangement.SpaceBetween,
         ) {
             PosChip(Pos.ADJECTIVE)
-            Text("Very keen to learn new things.", style = MaterialTheme.typography.titleLarge)
-            Text("c _ _ _ _ _ _", style = MaterialTheme.typography.titleMedium, color = MaterialTheme.colorScheme.primary)
+            Text("Very keen to learn new things.", style = MaterialTheme.typography.headlineSmall)
+            Text("c _ _ _ _ _ _", style = MaterialTheme.typography.titleMedium, color = fc.gold)
         }
     }
 }

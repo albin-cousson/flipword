@@ -27,9 +27,11 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.Button
-import androidx.compose.material3.SegmentedButton
-import androidx.compose.material3.SegmentedButtonDefaults
-import androidx.compose.material3.SingleChoiceSegmentedButtonRow
+import androidx.compose.material.icons.Icons
+import androidx.compose.material.icons.rounded.Add
+import androidx.compose.material.icons.rounded.Remove
+import androidx.compose.material3.FilledTonalIconButton
+import androidx.compose.material3.Icon
 import androidx.compose.material3.Switch
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
@@ -58,10 +60,15 @@ import fr.albin.flipword.reminder.Reminders
 import fr.albin.flipword.ui.AppViewModel
 import fr.albin.flipword.ui.components.LevelTag
 import fr.albin.flipword.ui.theme.Flip
+import fr.albin.flipword.ui.components.stoneGrain
 import fr.albin.flipword.ui.theme.levelColor
 import java.time.LocalDate
 import java.time.format.DateTimeFormatter
 import java.util.Locale
+
+private const val GOAL_MIN = 5
+private const val GOAL_MAX = 50
+private const val GOAL_STEP = 5
 
 @Composable
 fun MeScreen(s: AppState, deck: Deck, today: Long, vm: AppViewModel) {
@@ -77,29 +84,30 @@ fun MeScreen(s: AppState, deck: Deck, today: Long, vm: AppViewModel) {
 
     Column(Modifier.fillMaxSize().verticalScroll(rememberScrollState()).statusBarsPadding().padding(horizontal = 20.dp)) {
         Spacer(Modifier.height(16.dp))
-        Text("Me", style = MaterialTheme.typography.headlineMedium)
+        Text("Explorer's journal", style = MaterialTheme.typography.headlineMedium)
         Spacer(Modifier.height(16.dp))
 
         // Stats
         Row(Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.spacedBy(12.dp)) {
-            Stat("${Activity.streak(s.activity, s.goal, today)}", "day streak", "best ${Activity.bestStreak(s.activity, s.goal)}", Modifier.weight(1f), Flip.colors.streak)
-            Stat("$learned", "words learned", "of ${s.progress.size} seen", Modifier.weight(1f), Flip.colors.know)
-            Stat("${s.totalAnswers}", "cards", "answered", Modifier.weight(1f), MaterialTheme.colorScheme.primary)
+            Stat("${Activity.streak(s.days, s.goal, today)}", "days of torch", "best ${Activity.bestStreak(s.days, s.goal)}", Modifier.weight(1f), Flip.colors.streak)
+            val known = s.progress.values.count { it.known }
+            Stat("${s.progress.size}", "words met", "${s.progress.size - known} map · $known treasure", Modifier.weight(1f), MaterialTheme.colorScheme.primary)
+            Stat("$learned", "learned", "known on 3 days", Modifier.weight(1f), Flip.colors.know)
         }
         Spacer(Modifier.height(12.dp))
         WeekChart(s, today)
 
         // Level
-        Section("Level")
-        Column(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.large).background(MaterialTheme.colorScheme.surfaceContainerLowest).padding(20.dp)) {
+        Section("Temples")
+        Column(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.large).background(Flip.colors.stone).stoneGrain().padding(20.dp)) {
             Row(verticalAlignment = Alignment.CenterVertically) {
                 Box(Modifier.size(56.dp).clip(MaterialTheme.shapes.medium).background(levelColor(s.level)), contentAlignment = Alignment.Center) {
                     Text(s.level.name, style = MaterialTheme.typography.titleLarge, color = Color.White)
                 }
                 Spacer(Modifier.width(14.dp))
                 Column(Modifier.weight(1f)) {
-                    Text(s.level.title, style = MaterialTheme.typography.titleMedium)
-                    Text("${stats.learned} of ${stats.total} words learned", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                    Text(s.level.temple, style = MaterialTheme.typography.titleMedium)
+                    Text("${s.level.title} · ${stats.learned} of ${stats.total} words learned", style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
             if (s.history.isNotEmpty()) {
@@ -109,29 +117,39 @@ fun MeScreen(s: AppState, deck: Deck, today: Long, vm: AppViewModel) {
                     Row(Modifier.padding(vertical = 3.dp), verticalAlignment = Alignment.CenterVertically) {
                         LevelTag(e.level)
                         Spacer(Modifier.width(10.dp))
-                        Text(LocalDate.ofEpochDay(e.day).format(fmt), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                        Text("${e.level.temple} · " + LocalDate.ofEpochDay(e.day).format(fmt), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                     }
                 }
             }
             Spacer(Modifier.height(16.dp))
-            Button(onClick = vm::startLevelUp, modifier = Modifier.fillMaxWidth().height(52.dp), shape = CircleShape) {
-                Text(if (s.level.next != null) "Take the ${s.level.name} level test" else "Take the C2 test")
+            Button(onClick = vm::startLevelUp, modifier = Modifier.fillMaxWidth().height(52.dp), shape = MaterialTheme.shapes.medium) {
+                Text(if (s.level.next != null) "Take the ${s.level.name} trial" else "Take the final trial")
             }
             Text(
-                "Pass it to move up to the next level. It is proposed automatically at 80% of your level.",
+                "Pass it to reach the next temple. The door opens by itself when you have found 80% of your words.",
                 style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.padding(top = 8.dp),
             )
         }
 
         // Settings
-        Section("Daily goal")
-        SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
-            listOf(10, 20, 30).forEachIndexed { i, g ->
-                SegmentedButton(selected = s.goal == g, onClick = { vm.setGoal(g) }, shape = SegmentedButtonDefaults.itemShape(i, 3)) { Text("$g cards") }
+        Section("Daily expedition")
+        Row(
+            Modifier.fillMaxWidth().clip(MaterialTheme.shapes.large).background(Flip.colors.stone).stoneGrain().padding(horizontal = 12.dp, vertical = 10.dp),
+            verticalAlignment = Alignment.CenterVertically,
+        ) {
+            FilledTonalIconButton(onClick = { vm.setGoal(s.goal - GOAL_STEP) }, enabled = s.goal > GOAL_MIN) {
+                Icon(Icons.Rounded.Remove, contentDescription = "Fewer cards")
+            }
+            Column(Modifier.weight(1f), horizontalAlignment = Alignment.CenterHorizontally) {
+                Text("${s.goal} cards", style = MaterialTheme.typography.titleLarge)
+                Text("different words each day", style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+            }
+            FilledTonalIconButton(onClick = { vm.setGoal(s.goal + GOAL_STEP) }, enabled = s.goal < GOAL_MAX) {
+                Icon(Icons.Rounded.Add, contentDescription = "More cards")
             }
         }
         Section("Settings")
-        Column(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.large).background(MaterialTheme.colorScheme.surfaceContainerLowest)) {
+        Column(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.large).background(Flip.colors.stone).stoneGrain()) {
             ToggleRow("Daily reminder", if (s.reminderOn) "Every day at ${hhmm(s.reminderMinutes)}, only if the goal isn't reached" else "A gentle nudge once a day", s.reminderOn) { on ->
                 if (on && Build.VERSION.SDK_INT >= 33 && !Reminders.canNotify(context)) notifLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
                 else vm.setReminder(on, s.reminderMinutes)
@@ -144,19 +162,8 @@ fun MeScreen(s: AppState, deck: Deck, today: Long, vm: AppViewModel) {
             }
             ToggleRow("Say the word aloud", "Read each word when the card flips", s.autoSpeak) { vm.setAutoSpeak(it) }
         }
-        Spacer(Modifier.height(12.dp))
-        Text("Theme", style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.onSurfaceVariant)
-        Spacer(Modifier.height(6.dp))
-        SingleChoiceSegmentedButtonRow(Modifier.fillMaxWidth()) {
-            ThemeMode.entries.forEachIndexed { i, m ->
-                SegmentedButton(selected = s.theme == m, onClick = { vm.setTheme(m) }, shape = SegmentedButtonDefaults.itemShape(i, 3)) {
-                    Text(m.name.lowercase().replaceFirstChar { it.uppercase() })
-                }
-            }
-        }
-
-        Section("Start again")
-        OutlinedButton(onClick = { confirmPlacement = true }, modifier = Modifier.fillMaxWidth().height(52.dp), shape = CircleShape) { Text("Retake the placement test") }
+        Section("New expedition")
+        OutlinedButton(onClick = { confirmPlacement = true }, modifier = Modifier.fillMaxWidth().height(52.dp), shape = MaterialTheme.shapes.medium) { Text("Find my starting camp again") }
         Spacer(Modifier.height(8.dp))
         TextButton(onClick = { confirmReset = true }, modifier = Modifier.fillMaxWidth()) {
             Text("Reset all progress", color = MaterialTheme.colorScheme.error)
@@ -177,7 +184,7 @@ fun MeScreen(s: AppState, deck: Deck, today: Long, vm: AppViewModel) {
         AlertDialog(
             onDismissRequest = { confirmReset = false },
             title = { Text("Reset all progress?") },
-            text = { Text("Your boxes, level and streak will be erased. This can't be undone.") },
+            text = { Text("Your boxes, level and streak will be erased. The words you added stay, back on your map. This can't be undone.") },
             confirmButton = { TextButton(onClick = { confirmReset = false; vm.resetProgress() }) { Text("Reset", color = MaterialTheme.colorScheme.error) } },
             dismissButton = { TextButton(onClick = { confirmReset = false }) { Text("Cancel") } },
         )
@@ -205,7 +212,7 @@ private fun Section(title: String) {
 
 @Composable
 private fun Stat(value: String, label: String, sub: String, modifier: Modifier, accent: Color) {
-    Column(modifier.clip(MaterialTheme.shapes.large).background(MaterialTheme.colorScheme.surfaceContainerLowest).padding(16.dp)) {
+    Column(modifier.clip(MaterialTheme.shapes.large).background(Flip.colors.stone).stoneGrain().padding(16.dp)) {
         Text(value, style = MaterialTheme.typography.headlineLarge, color = accent)
         Text(label, style = MaterialTheme.typography.labelLarge)
         Text(sub, style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
@@ -218,7 +225,7 @@ private fun WeekChart(s: AppState, today: Long) {
     val days = (6 downTo 0).map { today - it }
     val max = maxOf(s.goal, days.maxOf { s.answeredOn(it) }).toFloat()
     val fmt = DateTimeFormatter.ofPattern("EEEEE", Locale.UK)
-    Column(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.large).background(MaterialTheme.colorScheme.surfaceContainerLowest).padding(16.dp)) {
+    Column(Modifier.fillMaxWidth().clip(MaterialTheme.shapes.large).background(Flip.colors.stone).stoneGrain().padding(16.dp)) {
         Text("Last 7 days", style = MaterialTheme.typography.labelLarge)
         Spacer(Modifier.height(12.dp))
         Row(Modifier.fillMaxWidth().height(96.dp), horizontalArrangement = Arrangement.spacedBy(8.dp), verticalAlignment = Alignment.Bottom) {

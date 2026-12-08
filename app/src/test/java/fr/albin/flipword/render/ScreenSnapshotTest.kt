@@ -53,7 +53,7 @@ class ScreenSnapshotTest {
     private val today = LocalDate.now().toEpochDay()
 
     /** A learner at B1 after a few weeks: mixed boxes, a 5-day streak, 8 cards done today. */
-    private fun state(theme: ThemeMode = ThemeMode.LIGHT): AppState {
+    private fun state(theme: ThemeMode = ThemeMode.DARK): AppState {
         val rnd = Random(7)
         val progress = mutableMapOf<String, WordProgress>()
         deck.byLevel[Level.B1]!!.take(150).forEach { c ->
@@ -68,7 +68,8 @@ class ScreenSnapshotTest {
         )
     }
 
-    private fun snap(name: String, theme: ThemeMode = ThemeMode.LIGHT, content: @Composable () -> Unit) {
+    private fun snap(name: String, theme: ThemeMode = ThemeMode.DARK, content: @Composable () -> Unit) {
+        fr.albin.flipword.ui.components.StaticMotion.enabled = true
         val activity = Robolectric.buildActivity(ComponentActivity::class.java).setup().get()
         activity.setContent { FlipwordTheme(theme, content) }
         val looper = shadowOf(Looper.getMainLooper())
@@ -84,20 +85,28 @@ class ScreenSnapshotTest {
 
     private fun card(word: String) = deck.cards.first { it.word == word }
 
+    @Test fun launcherIcon() {
+        val d = app.getDrawable(fr.albin.flipword.R.mipmap.ic_launcher)!!
+        val bmp = Bitmap.createBitmap(432, 432, Bitmap.Config.ARGB_8888)
+        d.setBounds(0, 0, 432, 432)
+        d.draw(Canvas(bmp))
+        File(out, "icon.png").outputStream().use { bmp.compress(Bitmap.CompressFormat.PNG, 100, it) }
+    }
+
     @Test fun welcome() = snap("welcome") { WelcomeScreen(onStart = {}) }
 
     @Test fun home() {
         val s = state()
-        snap("home") { HomeScreen(s, deck, today, {}, {}, {}, {}) }
-        snap("home_dark", ThemeMode.DARK) { HomeScreen(s, deck, today, {}, {}, {}, {}) }
+        snap("home") { HomeScreen(s, deck, today, {}, {}, {}) }
+        snap("home_dark", ThemeMode.DARK) { HomeScreen(s, deck, today, {}, {}, {}) }
     }
 
     @Test fun session() {
         val s = state()
         val q = listOf(card("curious"), card("afford"), card("rescue"))
-        snap("session_front") { SessionScreen(SessionUi(q), s, {}, {}, {}, {}, {}) }
-        snap("session_back") { SessionScreen(SessionUi(q, revealed = true, lastKnown = true), s, {}, {}, {}, {}, {}) }
-        snap("session_back_dark", ThemeMode.DARK) { SessionScreen(SessionUi(q, revealed = true, lastKnown = false), s, {}, {}, {}, {}, {}) }
+        snap("session_front") { SessionScreen(SessionUi(q), s, {}, {}, {}) }
+        snap("session_peek") { SessionScreen(SessionUi(q, revealed = true), s, {}, {}, {}) }
+        snap("session_peek_dark", ThemeMode.DARK) { SessionScreen(SessionUi(q, 1, revealed = true), s, {}, {}, {}) }
     }
 
     @Test fun summary() {
@@ -117,11 +126,13 @@ class ScreenSnapshotTest {
         val block = LevelTests.placementBlock(deck, Level.A2, Random(3), mutableSetOf())
         val yesNo = block.items.indexOfFirst { it is fr.albin.flipword.data.TestItem.YesNo }
         val choice = block.items.indexOfFirst { it is fr.albin.flipword.data.TestItem.Choice }
-        snap("test_yesno") { TestScreen(TestUi(TestKind.PLACEMENT, Level.A1, Level.A2, block.items, index = yesNo), {}, {}, false, {}, {}, {}) }
-        snap("test_choice") { TestScreen(TestUi(TestKind.PLACEMENT, Level.A1, Level.A2, block.items, index = choice), {}, {}, false, {}, {}, {}) }
-        val scores = listOf(BlockScore(Level.A1, 1f, 0f, 1f), BlockScore(Level.A2, 0.83f, 0f, 1f), BlockScore(Level.B1, 0.5f, 0.25f, 0.5f))
+        snap("test_yesno") { TestScreen(TestUi(TestKind.PLACEMENT, Level.A1, Level.A2, block.items, index = yesNo), {}, {}, {}, false, {}, {}, {}) }
+        snap("test_choice") { TestScreen(TestUi(TestKind.PLACEMENT, Level.A1, Level.A2, block.items, index = choice), {}, {}, {}, false, {}, {}, {}) }
+        val gap = block.items.indexOfFirst { it is fr.albin.flipword.data.TestItem.Gap }
+        snap("test_gap") { TestScreen(TestUi(TestKind.PLACEMENT, Level.A1, Level.A2, block.items, index = gap), {}, {}, {}, false, {}, {}, {}) }
+        val scores = listOf(BlockScore(Level.A1, 1f, 0f, 1f, 1f), BlockScore(Level.A2, 0.83f, 0f, 1f, 0.67f), BlockScore(Level.B1, 0.5f, 0.25f, 0.5f, 0.33f))
         snap("result_placement") { TestResultScreen(TestResult(TestKind.PLACEMENT, Level.A1, Level.B1, false, scores), {}, {}, {}) }
-        snap("result_levelup") { TestResultScreen(TestResult(TestKind.LEVEL_UP, Level.B1, Level.B2, true, listOf(BlockScore(Level.B1, 0.92f, 0f, 1f))), {}, {}, {}) }
+        snap("result_levelup") { TestResultScreen(TestResult(TestKind.LEVEL_UP, Level.B1, Level.B2, true, listOf(BlockScore(Level.B1, 0.92f, 0f, 1f, 0.8f))), {}, {}, {}) }
     }
 
     @Test fun me() {

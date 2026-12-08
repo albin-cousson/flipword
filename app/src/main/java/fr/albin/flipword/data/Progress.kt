@@ -73,8 +73,24 @@ object Scheduler {
     }
 
     /**
-     * "Oops, I was wrong": the user said "I know" but the revealed word was not the one they had in
-     * mind. Replays the answer as "I don't know" from the state before that answer.
+     * A word the user added by hand: straight on the map (due today) or in the treasure (checked
+     * again in 3 days, like a word known at first sight). It was never answered, so it counts
+     * neither as a practice day nor as one of today's new words.
      */
-    fun correct(before: WordProgress?, id: String, today: Long): WordProgress = answer(before, id, known = false, today = today)
+    fun added(id: String, known: Boolean, today: Long): WordProgress {
+        val streak = if (known) 2 else 0
+        return WordProgress(
+            id = id, streak = streak, known = known, due = if (known) today + gapFor(streak) else today,
+            lastDay = NEVER, firstDay = NEVER, seen = 0, lapses = 0,
+        )
+    }
+
+    /** The lastDay / firstDay of a word that was never answered. */
+    const val NEVER = 0L
+
+    /**
+     * "Oops": the user takes back their answer. Replays it the other way from the state before it
+     * ("I know" becomes "I don't know" by default, and "not yet" becomes "I know" with known = true).
+     */
+    fun correct(before: WordProgress?, id: String, today: Long, known: Boolean = false): WordProgress = answer(before, id, known = known, today = today)
 }
