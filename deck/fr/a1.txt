@@ -1,0 +1,170 @@
+afraid|effrayé, qui a peur
+afternoon|l'après-midi
+airport|l'aéroport
+angry|en colère
+animal|l'animal
+answer|la réponse
+apple|la pomme
+arrive|arriver
+aunt|la tante
+autumn|l'automne
+baby|le bébé
+bag|le sac
+bank|la banque
+bathroom|la salle de bain
+beach|la plage
+beautiful|beau, belle
+bed|le lit
+begin|commencer
+bird|l'oiseau
+birthday|l'anniversaire
+boring|ennuyeux
+borrow|emprunter
+bottle|la bouteille
+brain|le cerveau
+bread|le pain
+breakfast|le petit-déjeuner
+bridge|le pont
+bright|lumineux, vif
+brother|le frère
+build|construire
+busy|occupé
+buy|acheter
+careful|prudent
+carry|porter
+celebrate|fêter, célébrer
+chair|la chaise
+cheese|le fromage
+child|l'enfant
+choose|choisir
+city|la ville
+clean|propre
+clever|intelligent, malin
+climb|grimper, escalader
+clock|l'horloge
+clothes|les vêtements
+cloud|le nuage
+coat|le manteau
+cold|froid
+collect|collectionner
+cook|cuisiner
+corner|le coin
+cousin|le cousin, la cousine
+cry|pleurer
+cup|la tasse
+dangerous|dangereux
+dark|sombre
+daughter|la fille (enfant)
+delicious|délicieux
+describe|décrire
+dictionary|le dictionnaire
+different|différent
+difficult|difficile
+dinner|le dîner
+dirty|sale
+dream|le rêve
+drink|boire
+dry|sec
+early|tôt, en avance
+easy|facile
+enjoy|apprécier, aimer
+evening|le soir
+expensive|cher
+famous|célèbre
+farm|la ferme
+fast|rapide
+feel|ressentir, se sentir
+find|trouver
+finish|finir
+flower|la fleur
+forget|oublier
+free|gratuit, libre
+friend|l'ami
+funny|drôle
+garden|le jardin
+gift|le cadeau
+glasses|les lunettes
+grass|l'herbe
+grow|grandir, pousser
+guest|l'invité
+habit|l'habitude
+happy|heureux
+healthy|sain, en bonne santé
+heavy|lourd
+hide|cacher, se cacher
+hill|la colline
+holiday|les vacances
+homework|les devoirs
+hope|espérer
+hospital|l'hôpital
+hungry|affamé, qui a faim
+husband|le mari
+idea|l'idée
+important|important
+island|l'île
+job|le travail, l'emploi
+key|la clé
+kitchen|la cuisine (pièce)
+knife|le couteau
+language|la langue
+late|en retard
+lazy|paresseux
+learn|apprendre
+library|la bibliothèque
+listen|écouter
+lonely|seul, qui se sent seul
+lucky|chanceux
+lunch|le déjeuner
+meal|le repas
+meet|rencontrer, retrouver
+message|le message
+money|l'argent
+mountain|la montagne
+mouth|la bouche
+neighbour|le voisin
+never|jamais
+noise|le bruit
+often|souvent
+parent|le parent
+pay|payer
+pocket|la poche
+poor|pauvre
+price|le prix
+problem|le problème
+quiet|calme, silencieux
+rain|la pluie
+remember|se souvenir
+rich|riche
+river|la rivière, le fleuve
+rude|impoli
+sad|triste
+sell|vendre
+shy|timide
+sick|malade
+sleep|dormir
+smile|le sourire
+soon|bientôt
+spend|dépenser, passer (du temps)
+spring|le printemps
+strong|fort
+sweet|sucré
+tall|grand (taille)
+tired|fatigué
+together|ensemble
+tomorrow|demain
+tooth|la dent
+ugly|laid, moche
+umbrella|le parapluie
+uncle|l'oncle
+usually|d'habitude
+wait|attendre
+wake|se réveiller
+warm|chaud (agréable)
+weather|le temps (météo)
+weekend|le week-end
+wife|la femme (épouse)
+window|la fenêtre
+winter|l'hiver
+wrong|faux, incorrect
+yesterday|hier
+young|jeune

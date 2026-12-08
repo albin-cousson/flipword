@@ -1,0 +1,145 @@
+alleviate|soulager, atténuer
+apprehensive|appréhensif, inquiet
+apt|approprié, enclin à
+avid|passionné, avide
+beforehand|à l'avance
+benign|bénin, bienveillant
+bliss|le bonheur absolu
+bribe|le pot-de-vin
+candid|franc, sincère
+cite|citer
+claustrophobic|claustrophobe, étouffant
+clutter|le fouillis, l'encombrement
+collaborate|collaborer
+comply|se conformer, obéir
+conform|se conformer
+conscientious|consciencieux
+constraint|la contrainte
+crave|avoir une envie folle de
+credible|crédible
+crude|rudimentaire, grossier
+crumble|s'effriter, s'écrouler
+cynicism|le cynisme
+daunting|intimidant, décourageant
+depict|représenter, dépeindre
+detest|détester
+detrimental|nuisible, préjudiciable
+discard|jeter, se débarrasser de
+disdain|le dédain
+dismal|lugubre, lamentable
+diversity|la diversité
+drawback|l'inconvénient
+durable|durable, résistant
+eccentric|excentrique
+effortless|facile, sans effort
+elaborate|élaboré, complexe
+elusive|insaisissable
+embark|se lancer dans, embarquer
+envisage|envisager
+evoke|évoquer
+exert|exercer
+exuberant|exubérant
+fatigue|la fatigue
+flatter|flatter
+flourish|prospérer, s'épanouir
+forfeit|perdre (par forfait)
+gadget|le gadget
+gruelling|exténuant
+gruesome|horrible, macabre
+haggle|marchander
+harass|harceler
+hostile|hostile
+hypocrite|l'hypocrite
+immense|immense
+impede|entraver
+inexplicable|inexplicable
+ingenious|ingénieux
+inherent|inhérent
+insecure|pas sûr de soi, peu sûr
+insightful|perspicace
+intuition|l'intuition
+irony|l'ironie
+juvenile|juvénile, puéril
+legacy|l'héritage, le legs
+lethargic|léthargique, apathique
+ludicrous|ridicule, absurde
+marvel|s'émerveiller
+meaningless|dénué de sens
+methodical|méthodique
+mingle|se mêler (aux invités)
+monotonous|monotone
+naive|naïf
+negligible|négligeable
+nostalgic|nostalgique
+notable|notable, remarquable
+numb|engourdi
+oblige|obliger
+obscure|obscur, peu connu
+offspring|la progéniture
+outset|le début
+peasant|le paysan
+pertinent|pertinent
+pioneer|le pionnier
+placid|placide, calme
+plausible|plausible
+plummet|chuter, dégringoler
+portray|dépeindre, représenter
+precision|la précision
+predecessor|le prédécesseur
+profound|profond
+prolific|prolifique
+provoke|provoquer
+quest|la quête
+quirky|original, décalé
+rapport|la bonne relation, l'entente
+reassure|rassurer
+relinquish|renoncer à, céder
+reminisce|évoquer des souvenirs
+resent|en vouloir, mal supporter
+resilient|résilient
+respite|le répit
+robust|robuste
+ruthless|impitoyable
+sacrifice|le sacrifice
+sarcastic|sarcastique
+scorn|le mépris
+scrutiny|l'examen minutieux
+sedentary|sédentaire
+sentimental|sentimental
+smug|suffisant, content de soi
+spacious|spacieux
+speculate|spéculer, faire des suppositions
+spontaneous|spontané
+stamina|l'endurance
+staggering|stupéfiant
+startling|saisissant, surprenant
+superficial|superficiel
+sustainable|durable (écologique)
+swap|échanger
+tactful|plein de tact
+tangle|l'enchevêtrement, les nœuds
+tedious|fastidieux
+timid|timide, craintif
+tranquil|tranquille, paisible
+trauma|le traumatisme
+turmoil|l'agitation, le chaos
+tycoon|le magnat
+unconventional|non conventionnel
+upheaval|le bouleversement
+utensil|l'ustensile
+versatile|polyvalent
+vertical|vertical
+vicious|violent, cruel
+vitality|la vitalité
+voluntary|volontaire, bénévole
+voracious|vorace
+wary|méfiant
+wicked|méchant, malfaisant
+wry|ironique, désabusé
+zany|loufoque
+reluctantly|à contrecœur
+profoundly|profondément
+candidly|franchement
+inherently|intrinsèquement
+remotely|le moins du monde, à distance
+spontaneously|spontanément

@@ -1,0 +1,188 @@
+abandon|abandonner
+absorb|absorber
+accurate|précis, exact
+accuse|accuser
+adapt|s'adapter
+afford|avoir les moyens de
+aggressive|agressif
+alternative|l'alternative, la solution de rechange
+amazing|incroyable, génial
+ambitious|ambitieux
+announce|annoncer
+anxiety|l'anxiété
+apologise|s'excuser
+appetite|l'appétit
+approach|s'approcher de
+arrange|organiser
+ashamed|honteux
+attend|assister à
+available|disponible
+aware|conscient
+awkward|gênant, maladroit
+behave|se comporter
+benefit|l'avantage, le bienfait
+bitter|amer
+blame|reprocher, rejeter la faute sur
+bleed|saigner
+border|la frontière
+bother|déranger
+breath|le souffle, la respiration
+brief|bref
+calm|calme
+cancel|annuler
+career|la carrière
+careless|négligent, imprudent
+cave|la grotte
+ceremony|la cérémonie
+charity|l'association caritative
+chase|poursuivre, courir après
+cheerful|joyeux, gai
+climate|le climat
+comfort|réconforter
+compete|concourir, être en compétition
+complicated|compliqué
+compliment|le compliment
+confirm|confirmer
+conscious|conscient
+convince|convaincre
+courage|le courage
+crash|l'accident, la collision
+cruel|cruel
+curious|curieux
+damage|endommager, abîmer
+deadline|la date limite
+deny|nier
+deserve|mériter
+desperate|désespéré, prêt à tout
+destination|la destination
+disaster|la catastrophe
+disease|la maladie
+disgusting|dégoûtant
+distance|la distance
+dull|ennuyeux, terne
+duty|le devoir
+eager|impatient, désireux
+edge|le bord
+efficient|efficace
+embarrassed|gêné
+emotion|l'émotion
+enemy|l'ennemi
+entire|entier
+equipment|le matériel, l'équipement
+essential|essentiel
+eventually|finalement
+exhausted|épuisé
+expand|s'agrandir, développer
+experiment|l'expérience (scientifique)
+extinct|disparu, éteint (espèce)
+extraordinary|extraordinaire
+fade|s'estomper, pâlir
+failure|l'échec
+faint|s'évanouir
+fake|faux
+fluent|courant (dans une langue)
+fold|plier
+forecast|la prévision
+forgive|pardonner
+frequently|fréquemment
+frustrated|frustré
+fuel|le carburant
+generous|généreux
+gesture|le geste
+glance|jeter un coup d'œil
+gossip|les ragots, les commérages
+grab|attraper, saisir
+guilty|coupable
+habitat|l'habitat
+hate|détester
+heal|guérir, cicatriser
+hesitate|hésiter
+hire|louer, embaucher
+huge|énorme
+ignore|ignorer
+illness|la maladie
+immediately|immédiatement
+impressive|impressionnant
+increase|augmenter
+ingredient|l'ingrédient
+injury|la blessure
+innocent|innocent
+insist|insister
+jealous|jaloux
+judge|le juge
+kindness|la gentillesse
+laughter|les rires
+lie|mentir
+luggage|les bagages
+maintain|entretenir, maintenir
+melt|fondre
+mess|le désordre, le bazar
+miserable|malheureux
+narrow|étroit
+nasty|méchant, désagréable
+obvious|évident
+occasionally|de temps en temps
+ordinary|ordinaire
+overcome|surmonter
+owe|devoir (de l'argent)
+pale|pâle
+persuade|persuader
+pillow|l'oreiller
+poison|le poison
+praise|féliciter, faire l'éloge de
+precious|précieux
+pretend|faire semblant
+proof|la preuve
+protect|protéger
+punish|punir
+queue|la file d'attente
+rare|rare
+reduce|réduire
+refuse|refuser
+reliable|fiable
+rely|compter sur
+remove|enlever, retirer
+rescue|secourir, sauver
+responsible|responsable
+reward|la récompense
+ridiculous|ridicule
+ripe|mûr
+rough|rugueux, agité
+rubbish|les ordures, les déchets
+selfish|égoïste
+shallow|peu profond
+shelter|l'abri
+shiver|frissonner, grelotter
+sigh|soupirer
+sore|douloureux
+spoil|gâcher, gâter
+stare|fixer du regard
+steep|raide, escarpé
+struggle|avoir du mal, lutter
+stubborn|têtu
+suffer|souffrir
+surround|entourer
+suspect|le suspect
+swear|jurer
+temporary|temporaire
+threat|la menace
+tiny|minuscule
+tongue|la langue (organe)
+translate|traduire
+trust|faire confiance
+typical|typique
+unexpected|inattendu
+unique|unique
+urgent|urgent
+valuable|précieux, de valeur
+vast|vaste
+vehicle|le véhicule
+victim|la victime
+warn|avertir, prévenir
+waste|gaspiller
+weird|bizarre
+whisper|chuchoter
+wound|la blessure, la plaie
+yell|hurler
+firmly|fermement
+gradually|progressivement

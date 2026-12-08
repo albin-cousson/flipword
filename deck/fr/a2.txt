@@ -1,0 +1,164 @@
+abroad|à l'étranger
+accept|accepter
+accident|l'accident
+achieve|accomplir, atteindre
+admit|admettre, avouer
+adventure|l'aventure
+advice|le conseil
+allow|permettre, autoriser
+alone|seul
+ancient|ancien, antique
+annoying|agaçant
+anxious|anxieux, inquiet
+appear|apparaître, sembler
+appointment|le rendez-vous
+argue|se disputer
+asleep|endormi
+avoid|éviter
+awful|affreux
+bake|faire cuire au four
+bargain|la bonne affaire
+belong|appartenir
+bill|l'addition, la facture
+blanket|la couverture
+boil|bouillir, faire bouillir
+boss|le patron
+brave|courageux
+cheap|bon marché, pas cher
+challenge|le défi
+chance|la chance, la possibilité
+childhood|l'enfance
+choice|le choix
+coast|la côte
+comfortable|confortable
+common|courant, commun
+compare|comparer
+complain|se plaindre
+confident|sûr de soi, confiant
+confused|perdu, confus
+continue|continuer
+crowded|bondé
+customer|le client
+decide|décider
+destroy|détruire
+dessert|le dessert
+disappear|disparaître
+disappointed|déçu
+discover|découvrir
+earn|gagner (de l'argent)
+effort|l'effort
+empty|vide
+encourage|encourager
+enormous|énorme
+escape|s'échapper
+exactly|exactement
+expect|s'attendre à
+explain|expliquer
+fail|échouer, rater
+familiar|familier
+fear|la peur
+forest|la forêt
+fresh|frais
+frightened|effrayé
+furniture|les meubles
+gentle|doux, délicat
+grateful|reconnaissant
+greedy|gourmand, avide
+guess|deviner
+harmful|nocif
+heat|la chaleur
+helpful|utile, serviable
+honest|honnête
+impatient|impatient
+improve|améliorer
+include|inclure
+insect|l'insecte
+invent|inventer
+invite|inviter
+journey|le voyage, le trajet
+joke|la blague
+lend|prêter
+lose|perdre
+manage|réussir à, gérer
+married|marié
+mistake|l'erreur
+modern|moderne
+nervous|nerveux, stressé
+noisy|bruyant
+nowadays|de nos jours
+offer|offrir, proposer
+opinion|l'avis, l'opinion
+opportunity|l'occasion, l'opportunité
+opposite|opposé, contraire
+pack|faire ses bagages
+passenger|le passager
+patient|patient
+peaceful|paisible
+perfect|parfait
+permission|la permission
+pleasant|agréable
+polite|poli
+popular|populaire
+pour|verser
+prefer|préférer
+prepare|préparer
+prevent|empêcher, prévenir
+promise|promettre
+proud|fier
+pull|tirer
+purpose|le but
+quite|assez, plutôt
+receive|recevoir
+recently|récemment
+relax|se détendre
+remind|rappeler (à quelqu'un)
+rent|le loyer
+repair|réparer
+replace|remplacer
+retire|prendre sa retraite
+roof|le toit
+safe|en sécurité, sûr
+salary|le salaire
+scared|effrayé, qui a peur
+search|chercher, fouiller
+seem|sembler
+shout|crier
+silence|le silence
+silly|bête, idiot
+similar|semblable
+smooth|lisse
+soft|doux, mou
+steal|voler (dérober)
+stomach|l'estomac, le ventre
+storm|la tempête
+stranger|l'inconnu
+succeed|réussir
+suddenly|soudain
+suggest|suggérer
+surprised|surpris
+survive|survivre
+swallow|avaler
+talent|le talent
+temperature|la température
+thief|le voleur
+thirsty|assoiffé, qui a soif
+tidy|rangé, ordonné
+tradition|la tradition
+traffic|la circulation
+trouble|les ennuis, la difficulté
+truth|la vérité
+twice|deux fois
+unfortunately|malheureusement
+upset|contrarié, bouleversé
+useful|utile
+village|le village
+wallet|le portefeuille
+wedding|le mariage
+weight|le poids
+wet|mouillé
+whole|entier
+wide|large
+wild|sauvage
+wise|sage
+worried|inquiet
+worse|pire

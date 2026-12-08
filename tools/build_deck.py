@@ -29,10 +29,35 @@ def cefr_levels():
     return out
 
 
+def french(level):
+    out = {}
+    for n, line in enumerate(open(ROOT / "deck" / "fr" / f"{level.lower()}.txt", encoding="utf-8"), 1):
+        line = line.rstrip("\n")
+        if line and not line.startswith("#"):
+            word, _, fr = line.partition("|")
+            out[word.strip()] = fr.strip()
+    return out
+
+
+def usage(errors):
+    items = []
+    for n, line in enumerate(open(ROOT / "deck" / "usage.txt", encoding="utf-8"), 1):
+        line = line.rstrip("\n")
+        if not line or line.startswith("#"):
+            continue
+        f = [p.strip() for p in line.split("|")]
+        if len(f) != 6 or f[0] not in LEVELS or "___" not in f[1] or len(set(f[2:])) != 4:
+            errors.append(f"usage:{n} expected level|sentence with ___|answer|3 distinct wrong options: {line}")
+            continue
+        items.append(f)
+    return items
+
+
 def main():
     errors, warnings, cards, seen = [], [], [], {}
     ref = cefr_levels()
     for level in LEVELS:
+        fr = french(level)
         for n, line in enumerate(open(ROOT / "deck" / f"{level.lower()}.txt", encoding="utf-8"), 1):
             line = line.rstrip("\n")
             if not line or line.startswith("#"):
@@ -58,7 +83,10 @@ def main():
             r = ref.get(word)
             if r and abs(LEVELS.index(r) - LEVELS.index(level)) > 1:
                 warnings.append(f"{where} '{word}' is {r} in CEFR-J")
-            cards.append((f"{level.lower()}_{word}", word, POS[pos], level, clue, example))
+            if not fr.get(word):
+                errors.append(f"{where} no French translation for '{word}' in deck/fr/{level.lower()}.txt")
+            cards.append((f"{level.lower()}_{word}", word, POS[pos], level, clue, example, fr.get(word, "")))
+    gaps = usage(errors)
     for w in warnings:
         print("warn:", w)
     for e in errors:
@@ -80,8 +108,11 @@ def main():
     with open(ASSETS / "testwords.tsv", "w", encoding="utf-8") as o:
         for w, l in test.items():
             o.write(f"{w}\t{l}\n")
+    with open(ASSETS / "usage.tsv", "w", encoding="utf-8") as o:
+        for g in gaps:
+            o.write("\t".join(g) + "\n")
     per = {l: sum(1 for c in cards if c[3] == l) for l in LEVELS}
-    print(f"cards: {len(cards)} {per}; test words: {len(test)}")
+    print(f"cards: {len(cards)} {per}; test words: {len(test)}; gap-fill items: {len(gaps)}")
 
 
 if __name__ == "__main__":

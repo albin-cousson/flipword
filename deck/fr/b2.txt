@@ -1,0 +1,189 @@
+absurd|absurde
+accommodation|le logement, l'hébergement
+acknowledge|reconnaître
+adequate|suffisant, adéquat
+adore|adorer
+affordable|abordable
+alter|modifier
+ambiguous|ambigu
+anticipate|anticiper, prévoir
+arrogant|arrogant
+assess|évaluer
+astonished|stupéfait
+bankrupt|en faillite
+barrier|la barrière, l'obstacle
+betray|trahir
+bizarre|bizarre
+blend|mélanger, mixer
+boost|stimuler, renforcer
+breathtaking|à couper le souffle
+browse|flâner, parcourir
+bruise|le bleu, l'ecchymose
+budget|le budget
+bully|harceler, brutaliser
+cheat|tricher
+chew|mâcher
+clumsy|maladroit
+colleague|le collègue
+commute|faire le trajet domicile-travail
+compulsory|obligatoire
+conceal|dissimuler
+confess|avouer
+consistent|régulier, constant
+cope|faire face, se débrouiller
+crawl|ramper, marcher à quatre pattes
+crucial|crucial
+cynical|cynique
+dawn|l'aube
+decent|correct, convenable
+deceive|tromper
+defeat|vaincre, battre
+deliberately|délibérément
+demanding|exigeant
+dense|dense, épais
+despise|mépriser
+detect|détecter
+determined|déterminé
+dilemma|le dilemme
+dim|faible, tamisé
+disguise|le déguisement
+dismiss|écarter, licencier
+disrupt|perturber
+distract|distraire
+donate|faire un don
+dread|redouter
+drought|la sécheresse
+elegant|élégant
+embrace|serrer dans ses bras, adopter
+enhance|améliorer, mettre en valeur
+estimate|estimer
+exaggerate|exagérer
+exceed|dépasser
+exhausting|épuisant
+exotic|exotique
+explode|exploser
+fabulous|fabuleux
+fierce|féroce, violent
+flaw|le défaut
+flee|fuir
+flexible|flexible
+frankly|franchement
+furious|furieux
+gasp|avoir le souffle coupé
+gaze|contempler, regarder fixement
+genuine|authentique, sincère
+gloomy|sombre, morose
+grasp|saisir, comprendre
+grief|le chagrin, le deuil
+grin|le large sourire
+harm|le mal, le tort
+hilarious|hilarant
+hint|l'indice
+hollow|creux
+hug|le câlin
+humble|humble, modeste
+identical|identique
+ignorant|ignorant
+imply|sous-entendre
+impulsive|impulsif
+inevitable|inévitable
+inherit|hériter
+insult|l'insulte
+interfere|se mêler de
+interrupt|interrompre
+irritating|irritant
+keen|enthousiaste, passionné
+leak|la fuite
+legend|la légende
+lengthy|long, interminable
+linger|s'attarder, persister
+literally|littéralement
+litter|les déchets (par terre)
+mature|mûr, mature
+mediocre|médiocre
+mercy|la pitié, la clémence
+mimic|imiter
+modest|modeste
+mumble|marmonner
+naughty|vilain, pas sage
+neat|soigné, bien rangé
+neglect|négliger
+nightmare|le cauchemar
+nuisance|la nuisance, l'embêtement
+obey|obéir
+obsessed|obsédé
+odd|étrange, bizarre
+offend|vexer, offenser
+optimistic|optimiste
+outcome|le résultat, l'issue
+outrageous|scandaleux
+overlook|négliger, donner sur
+overwhelmed|débordé, submergé
+peak|le sommet, le pic
+peel|éplucher
+persistent|persistant, tenace
+pessimistic|pessimiste
+postpone|reporter
+precisely|précisément
+prejudice|le préjugé
+priority|la priorité
+prompt|rapide
+punctual|ponctuel
+quarrel|la dispute
+quit|arrêter, démissionner
+rebel|le rebelle
+recipe|la recette
+reckless|imprudent, téméraire
+refund|le remboursement
+regret|regretter
+relief|le soulagement
+reluctant|réticent
+remarkable|remarquable
+resign|démissionner
+revenge|la vengeance
+rival|le rival
+rural|rural
+scar|la cicatrice
+scent|le parfum, l'odeur
+seldom|rarement
+sensible|raisonnable, sensé
+sensitive|sensible
+shrink|rétrécir
+shrug|hausser les épaules
+sincere|sincère
+slip|glisser
+sneeze|éternuer
+snore|ronfler
+soak|tremper
+sophisticated|sophistiqué
+spare|de rechange, en plus
+squeeze|presser
+stain|la tache
+starving|affamé, mort de faim
+stingy|radin
+straightforward|simple, direct
+striking|frappant
+subtle|subtil
+suburb|la banlieue
+sue|poursuivre en justice
+suspicious|suspect, méfiant
+sympathetic|compréhensif
+tempting|tentant
+thorough|minutieux
+thoughtful|attentionné
+thrilled|ravi
+tolerate|tolérer
+tough|dur, difficile
+tricky|délicat, épineux
+trivial|insignifiant
+unbearable|insupportable
+undoubtedly|sans aucun doute
+vanish|disparaître
+vital|vital
+volunteer|le bénévole
+wealthy|riche, aisé
+weary|las, épuisé
+wipe|essuyer
+witness|le témoin
+yawn|bâiller
+yearn|désirer ardemment

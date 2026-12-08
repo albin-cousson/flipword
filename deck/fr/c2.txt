@@ -1,0 +1,147 @@
+abhor|abhorrer, avoir horreur de
+adept|habile, expert
+agile|agile
+aghast|horrifié, atterré
+allude|faire allusion
+ambivalent|ambivalent, partagé
+amorphous|informe
+antidote|l'antidote
+aptitude|l'aptitude, le don
+arcane|obscur, mystérieux
+arduous|ardu, pénible
+austere|austère
+autonomous|autonome
+banish|bannir, chasser
+belligerent|belliqueux, agressif
+bereft|désemparé, privé de
+blight|le fléau
+bogus|bidon, faux
+brevity|la brièveté
+brink|le bord (au bord de)
+callous|insensible, sans cœur
+cogent|convaincant
+colloquial|familier (langage)
+condone|tolérer, cautionner
+conjecture|la conjecture, la supposition
+consternation|la consternation
+contemptuous|méprisant
+contrive|s'arranger pour, manigancer
+derelict|abandonné, délabré
+derision|la dérision, la moquerie
+diligently|avec application
+diminish|diminuer
+disparage|dénigrer
+disseminate|diffuser
+ebb|décliner, refluer
+edifice|l'édifice
+elated|fou de joie, exalté
+embody|incarner
+emulate|imiter, prendre exemple sur
+ephemeral|éphémère
+equilibrium|l'équilibre
+euphemism|l'euphémisme
+euphoria|l'euphorie
+exude|respirer, dégager
+fallacy|l'idée fausse
+feign|feindre
+fluctuate|fluctuer
+forlorn|triste et délaissé
+fractious|grincheux, agité
+frolic|gambader
+gauche|gauche, maladroit
+grievance|le grief
+hamper|entraver, gêner
+haphazard|désordonné, au hasard
+hapless|malchanceux
+haughty|hautain
+hindsight|le recul (avec le recul)
+hinder|gêner, freiner
+idiosyncrasy|la particularité, la manie
+imperceptible|imperceptible
+impeccable|impeccable
+incongruous|incongru
+incumbent|le titulaire (du poste)
+indignant|indigné
+indolent|indolent, paresseux
+inexorable|inexorable
+infallible|infaillible
+inscrutable|impénétrable
+insular|replié sur soi, borné
+intrinsic|intrinsèque
+jargon|le jargon
+knack|le don, le coup de main
+lament|déplorer
+lassitude|la lassitude
+loiter|traîner, rôder
+magnanimous|magnanime
+malice|la malveillance
+malleable|malléable
+maverick|le franc-tireur, l'anticonformiste
+meticulous|méticuleux
+melancholy|la mélancolie
+menace|la menace, le fléau
+mundane|banal, terre à terre
+myriad|la myriade
+nascent|naissant
+nonchalant|nonchalant
+nostalgia|la nostalgie
+oblique|indirect, oblique
+opaque|opaque
+opulent|opulent, luxueux
+ostensibly|en apparence, soi-disant
+painstaking|minutieux
+paramount|primordial
+parochial|borné, de clocher
+pervasive|omniprésent
+philanthropist|le philanthrope
+posterity|la postérité
+precocious|précoce
+prolong|prolonger
+prone|sujet à, enclin à
+proverbial|proverbial
+qualm|le scrupule
+rapture|le ravissement, l'extase
+rebuke|réprimander
+recluse|l'ermite, le reclus
+reconcile|réconcilier, concilier
+redundancy|le licenciement (économique)
+relegate|reléguer
+remorse|le remords
+reproach|le reproche
+residue|le résidu
+rhetoric|la rhétorique
+rife|répandu, omniprésent
+ruminate|ruminer, méditer
+scholarly|érudit, savant
+secular|laïque
+shimmer|miroiter, scintiller
+smattering|les quelques notions
+solitude|la solitude
+spurious|fallacieux, faux
+squander|gaspiller, dilapider
+squint|plisser les yeux
+stipulate|stipuler
+stringent|strict, rigoureux
+succumb|succomber
+superfluous|superflu
+surreptitiously|en cachette, subrepticement
+tacit|tacite
+taciturn|taciturne
+tenacious|tenace
+topple|basculer, renverser
+treacherous|traître, dangereux
+trifle|la bagatelle
+uncanny|troublant, étrange
+unequivocal|sans équivoque
+vandalize|vandaliser
+venomous|venimeux
+verbatim|mot pour mot
+vicinity|les environs
+vindicate|donner raison à, disculper
+vortex|le tourbillon
+wallow|se vautrer, se complaire
+wane|décliner, s'estomper
+wistful|mélancolique, nostalgique
+tacitly|tacitement
+meticulously|méticuleusement
+inexorably|inexorablement
