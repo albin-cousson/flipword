@@ -8,8 +8,8 @@ Flipword is built for one French-speaking learner who practises in short daily s
 
 ## Features
 
-- **Placement test** (about 3 minutes): a yes/no word checklist with invented words to catch guessing, plus clue → word questions, climbing from A1 until a level is not yet mastered. You can override the result.
-- **Swipe cards**: a tinder-like swipe with I KNOW / NOT YET stamps and haptics, then a 3D flip that reveals the word, a colour-coded part of speech, a highlighted example and text-to-speech. Buttons and TalkBack actions do everything a swipe does.
+- **Placement test** (about 3–5 minutes), modelled on the big placement tests. For each level: a yes/no word checklist with invented words to catch guessing, clue → word questions (meaning), and fill-in-the-blank sentences (grammar and words in context). It is adaptive: it starts at A2, goes up after each pass, and down to A1 if needed. A level only counts as passed with a good total **and** 2 of the 3 skills. You can override the result.
+- **Swipe cards**: a tinder-like swipe with I KNOW / NOT YET stamps and haptics, then a 3D flip that reveals the word, its French translation (small, under the word), a colour-coded part of speech, a highlighted example and text-to-speech. Buttons and TalkBack actions do everything a swipe does.
 - **Hint** button: the first letter and the word's length.
 - **Honest self-check**: "Oops, I was thinking of another word" turns an "I know" into "Not yet".
 - **Spaced repetition**: "Not yet" → back tomorrow (and once more later in the same session). "I know" → back after 1, 3, 7 days. Known on 3 different days = learned, then long maintenance gaps (21, 60, 150 days). A word known at first sight is checked once more 3 days later.
@@ -17,7 +17,7 @@ Flipword is built for one French-speaking learner who practises in short daily s
 - **Daily goal** (10/20/30 cards), streak, 7-day chart, optional daily reminder that fires only if the goal isn't reached.
 - **Level-up test**: proposed automatically at 80 % learned (and 3 days after a failed try), or available at any time from the Me tab.
 - **1,003 hand-written cards** across A1–C2, and 6,797 CEFR-tagged test words.
-- Light and dark themes.
+- **"Night temple" design**: a Maya jungle expedition. Carved jade-stone cards, treasure gold, torch light, fireflies. Your level is a stepped pyramid that lights up as you learn, and the six levels are temples from the *Jungle Edge* (A1) to *The Lost City* (C2). Words go on your **Map** (to find) or into your **Treasure** (found).
 
 ## Tech Stack
 
@@ -28,7 +28,7 @@ Flipword is built for one French-speaking learner who practises in short daily s
 | Background | WorkManager | Daily reminder that survives reboots |
 | Speech | Android TextToSpeech | Offline pronunciation (en-GB, then en-US) |
 | Word data | CEFR-J Wordlist 1.5 + Octanove C1/C2 profile | The only openly licensed lists with CEFR level and part of speech for all six levels |
-| Design | ui-ux-pro-max "Vibrant & Block-based": indigo + green + amber, Nunito + DM Sans | Motivating, adult, readable; see `design-system/flipword/MASTER.md` |
+| Design | "Night temple": jungle green, jade stone, gold, torch orange; Cinzel + Alegreya Sans; textures and Maya motifs drawn in code | An adventure world the user chose so the app doesn't look like every other language app |
 | Tests | JUnit 4 + Robolectric (native graphics) | Logic tests plus screenshots of every screen without an emulator |
 
 ## Prerequisites
@@ -69,7 +69,7 @@ Cards live in `deck/<level>.txt`, one per line:
 curious|adj|Wanting to know or learn about something.|Children are naturally curious.
 ```
 
-`pos` is `n`, `v`, `adj` or `adv`. After editing, regenerate the assets:
+`pos` is `n`, `v`, `adj` or `adv`. Every word also needs a line `word|traduction` in `deck/fr/<level>.txt`. Test sentences live in `deck/usage.txt` (`level|sentence with ___|answer|wrong|wrong|wrong`). After editing, regenerate the assets:
 
 ```bash
 python3 tools/build_deck.py
